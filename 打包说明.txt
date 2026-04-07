@@ -1,0 +1,139 @@
+学术论文爬虫系统 - 打包说明
+=================================
+
+一、打包前检查清单
+----------------
+请确保项目中包含以下必须文件：
+
+✅ 核心文档：
+1. ✔️ SPIDER_SYSTEM_SETUP.md - 详细使用说明(已存在)
+2. ✔️ 安装说明.txt - 完整安装指南(已存在)  
+3. ✔️ install.bat - Windows一键安装脚本(已存在)
+4. ✔️ 打包说明.txt - 本文件
+
+✅ 后端项目(backend/)：
+1. ✔️ src/ - 所有后端源码
+2. ✔️ config/database.js - 数据库配置
+3. ✔️ scripts/init_database.js - 数据库初始化脚本
+4. ✔️ scripts/import_existing_data.js - 数据导入脚本
+5. ✔️ db_init.sql - SQL建表语句
+6. ✔️ package.json - Node.js依赖
+7. ✔️ README.md - 后端说明
+
+✅ 爬虫项目(spider/)：
+1. ✔️ crawl_by_school.py - 主要爬虫脚本
+2. ✔️ schools.csv - 学校列表配置文件
+3. ✔️ ui.py - 可选GUI界面
+4. ✔️ wos_spider.py - Web of Science爬虫
+5. ✔️ README.md - 爬虫说明(建议补充)
+
+✅ 前端项目(vue3-project/)：
+1. ✔️ src/ - 所有前端源码
+2. ✔️ public/ - 静态资源
+3. ✔️ package.json - 前端依赖
+4. ✔️ vite.config.ts - 构建配置
+5. ✔️ README.md - 前端说明
+
+✅ 临时目录(可清理)：
+1. ❓ downloads/ - 爬取的数据目录(建议空)
+2. ❓ edge_profile/ - 浏览器会话(首次使用需要，建议保留空文件夹)
+3. ❓ uploads/ - 上传目录(建议空)
+4. ❓ node_modules/ - 依赖目录(不应打包)
+
+二、使用前注意事项
+----------------
+
+⚠️ 重要：以下文件需要根据接收方环境修改
+
+1. 数据库配置：
+   文件：backend/config/database.js
+   修改内容：
+   ```javascript
+   const pool = mysql.createPool({
+     host: 'localhost',    // 可修改为具体IP
+     port: 3305,           // MySQL端口，可修改为3306
+     user: 'root',         // MySQL用户名
+     password: '',         // MySQL密码
+     database: 'cnki_spider_db',
+     // ...
+   });
+   ```
+
+2. 前端API地址：
+   文件：vue3-project/src/api/client.ts
+   修改内容：
+   ```typescript
+   const API_BASE_URL = 'http://localhost:3000/api'
+   // 如果后端部署在其他地址需要修改
+   ```
+
+3. 爬虫浏览器配置：
+   文件：spider/crawl_by_school.py
+   修改内容：一般不需要修改，除非有特殊浏览器配置需求
+
+三、接收方部署步骤
+----------------
+
+第1步：解压项目到本地目录
+第2步：双击运行 install.bat 或按安装说明操作
+第3步：修改数据库配置(如果需要)
+第4步：依次启动服务和登录知网
+
+四、打包方法
+------------
+
+### 方法一：Windows压缩(ZIP)
+1. 选中项目文件夹
+2. 右键 → 发送到 → 压缩(zipped)文件夹
+3. 压缩时确保排除：node_modules/、__pycache__/、.git/
+
+### 方法二：使用7-Zip(推荐)
+1. 安装7-Zip
+2. 选中项目文件夹 → 右键 → 7-Zip → 添加到压缩包
+3. 压缩格式：zip或7z
+4. 排除模式：输入 "node_modules\* .git\* __pycache__\*"
+
+### 方法三：命令行(适用于开发人员)
+```bash
+# Linux/Mac
+cd /path/to/项目
+zip -r system_project.zip . -x "node_modules/*" "__pycache__/*" ".git/*" ".idea/*" "venv/*" "uploads/*" "downloads/*"
+
+# 或使用tar
+tar -czf system_project.tar.gz --exclude=node_modules --exclude=__pycache__ --exclude=.git .
+```
+
+五、文件大小优化
+-------------
+当前估计文件大小：
+- 源码文件：~5MB
+- 文档文件：~0.5MB  
+- 总计：~5.5MB（不含node_modules）
+
+排除 node_modules (约200MB)可以大幅减小包体积
+
+六、打包完成检查
+-------------
+打包完成后请测试：
+1. 解压到干净的目录
+2. 检查是否可以正常阅读文档
+3. 检查目录结构是否正确
+4. 进行基础功能测试
+
+七、交付清单
+----------
+请确保随项目交付：
+1. 项目压缩包
+2. 简要的安装指南(可使用 安装说明.txt)
+3. 系统账号说明(如果有)
+4. 联系信息
+
+八、版本信息
+----------
+系统版本: 1.0.0
+打包日期: 2026-04-07
+包含组件: 前端 + 后端 + 爬虫 + 数据库
+
+=================================
+打包完成，可以交付使用！
+=================================

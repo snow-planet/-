@@ -1,0 +1,92 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  /* 公安科技监测平台 - 浅色政务主题 */
+  :root {
+    /* 白色背景系统 */
+    --background: oklch(0.97 0 0);
+    --foreground: oklch(0.15 0.01 250);
+    
+    /* 卡片 - 纯白 */
+    --card: oklch(1.00 0 0);
+    --card-foreground: oklch(0.15 0.01 250);
+    
+    /* 弹出层 */
+    --popover: oklch(1.00 0 0);
+    --popover-foreground: oklch(0.15 0.01 250);
+    
+    /* 主色 - 低饱和度政务蓝 */
+    --primary: oklch(0.40 0.10 250);
+    --primary-foreground: oklch(0.98 0 0);
+    
+    /* 次要色 */
+    --secondary: oklch(0.94 0.005 250);
+    --secondary-foreground: oklch(0.25 0.01 250);
+    
+    /* 柔和色 */
+    --muted: oklch(0.95 0.003 250);
+    --muted-foreground: oklch(0.50 0.01 250);
+    
+    /* 强调色 */
+    --accent: oklch(0.93 0.01 250);
+    --accent-foreground: oklch(0.20 0.01 250);
+    
+    /* 警示色 */
+    --destructive: oklch(0.48 0.14 25);
+    --destructive-foreground: oklch(0.98 0 0);
+    
+    /* 边框和输入 */
+    --border: oklch(0.88 0.005 250);
+    --input: oklch(0.92 0.005 250);
+    --ring: oklch(0.40 0.10 250);
+    
+    /* 图表色系 - 低饱和度，适合政务 */
+    --chart-1: oklch(0.40 0.10 250);
+    --chart-2: oklch(0.48 0.08 195);
+    --chart-3: oklch(0.52 0.08 145);
+    --chart-4: oklch(0.50 0.10 25);
+    --chart-5: oklch(0.48 0.07 300);
+    
+    --radius: 0.375rem;
+  }
+
+  .dark {
+    --background: oklch(0.97 0 0);
+    --foreground: oklch(0.15 0.01 250);
+    --card: oklch(1.00 0 0);
+    --card-foreground: oklch(0.15 0.01 250);
+    --popover: oklch(1.00 0 0);
+    --popover-foreground: oklch(0.15 0.01 250);
+    --primary: oklch(0.40 0.10 250);
+    --primary-foreground: oklch(0.98 0 0);
+    --secondary: oklch(0.94 0.005 250);
+    --secondary-foreground: oklch(0.25 0.01 250);
+    --muted: oklch(0.95 0.003 250);
+    --muted-foreground: oklch(0.50 0.01 250);
+    --accent: oklch(0.93 0.01 250);
+    --accent-foreground: oklch(0.20 0.01 250);
+    --destructive: oklch(0.48 0.14 25);
+    --destructive-foreground: oklch(0.98 0 0);
+    --border: oklch(0.88 0.005 250);
+    --input: oklch(0.92 0.005 250);
+    --ring: oklch(0.40 0.10 250);
+    --chart-1: oklch(0.40 0.10 250);
+    --chart-2: oklch(0.48 0.08 195);
+    --chart-3: oklch(0.52 0.08 145);
+    --chart-4: oklch(0.50 0.10 25);
+    --chart-5: oklch(0.48 0.07 300);
+  }
+}
+
+@layer base {
+  * {
+    border-color: oklch(var(--border));
+  }
+  body {
+    background-color: oklch(var(--background));
+    color: oklch(var(--foreground));
+    font-family: 'Geist', 'Geist Fallback', system-ui, sans-serif;
+  }
+}
