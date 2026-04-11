@@ -314,6 +314,59 @@ class SpiderController {
       res.status(500).json({ success: false, message: '手动导入论文失败', error: error.message });
     }
   }
+
+  // 本地客户端相关API
+  static async checkClientStatus(req, res) {
+    try {
+      const SpiderService = require('../services/SpiderService');
+      const status = SpiderService.getClientStatus();
+      res.json({ success: true, data: status });
+    } catch (error) {
+      console.error('检查客户端状态失败:', error);
+      res.status(500).json({ success: false, message: '检查客户端状态失败' });
+    }
+  }
+
+  static async receiveCookie(req, res) {
+    try {
+      const { cookies } = req.body;
+      if (!cookies || !Array.isArray(cookies)) {
+        return res.status(400).json({ success: false, message: '无效的Cookie' });
+      }
+
+      const SpiderService = require('../services/SpiderService');
+      SpiderService.setClientCookies(cookies);
+      
+      console.log(`[SpiderController] 收到客户端Cookie: ${cookies.length}个`);
+      await SpiderTask.addLog(0, 'info', `收到本地客户端Cookie: ${cookies.length}个`);
+      
+      res.json({ success: true, message: 'Cookie已更新' });
+    } catch (error) {
+      console.error('接收Cookie失败:', error);
+      res.status(500).json({ success: false, message: '接收Cookie失败' });
+    }
+  }
+
+  static async triggerLogin(req, res) {
+    try {
+      const SpiderService = require('../services/SpiderService');
+      const clientUrl = SpiderService.getClientUrl();
+      
+      if (!clientUrl) {
+        return res.status(400).json({ success: false, message: '本地客户端未连接' });
+      }
+
+      const axios = require('axios');
+      const response = await axios.post(`${clientUrl}/trigger-login`, {
+        auth_code: process.env.CLIENT_AUTH_CODE || 'cnki_spider_2024'
+      }, { timeout: 10000 });
+
+      res.json({ success: true, message: '已触发本地客户端' });
+    } catch (error) {
+      console.error('触发登录失败:', error);
+      res.status(500).json({ success: false, message: '触发本地客户端失败' });
+    }
+  }
 }
 
 module.exports = SpiderController;

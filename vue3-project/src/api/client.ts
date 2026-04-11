@@ -499,5 +499,17 @@ export const spiderApi = {
   // 测试Python环境
   async testPython() {
     return apiClient.request<{ success: boolean; data: any }>('/spider/test-python')
+  },
+
+  // 检查本地客户端状态
+  async getClientStatus() {
+    return apiClient.request<{ success: boolean; data: any }>('/spider/client/status')
+  },
+
+  // 触发本地客户端登录
+  async triggerLogin() {
+    return apiClient.request<{ success: boolean; message: string }>('/spider/trigger-login', {
+      method: 'POST'
+    })
   }
 }

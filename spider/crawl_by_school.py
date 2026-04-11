@@ -66,7 +66,23 @@ def build_driver(download_dir: str) -> webdriver.Edge:
     options.add_argument(f"--user-data-dir={base_profile_dir}")
     options.add_argument("--disable-blink-features=AutomationControlled")
     options.add_argument("--disable-popup-blocking")
-    options.add_experimental_option("excludeSwitches", ["enable-automation"])
+    options.add_argument("--disable-dev-shm-usage")
+    options.add_argument("--no-sandbox")
+    options.add_argument("--disable-benchmarking")
+    options.add_argument("--disable-extensions")
+    options.add_argument("--disable-background-networking")
+    options.add_argument("--disable-default-apps")
+    options.add_argument("--disable-sync")
+    options.add_argument("--disable-translate")
+    options.add_argument("--metrics-recording-only")
+    options.add_argument("--mute-audio")
+    options.add_argument("--no-first-run")
+    options.add_argument("--safebrowsing-disable-auto-update")
+    options.add_argument("--ignore-certificate-errors")
+    options.add_argument("--ignore-ssl-errors")
+    options.add_argument("--ignore-certificate-errors-spki-list")
+    # 反检测配置
+    options.add_experimental_option("excludeSwitches", ["enable-automation", "enable-blink-features=AutomationControlled"])
     options.add_experimental_option("useAutomationExtension", False)
     options.add_experimental_option(
         "prefs",
@@ -76,6 +92,7 @@ def build_driver(download_dir: str) -> webdriver.Edge:
             "download.directory_upgrade": True,
             "safebrowsing.enabled": True,
             "profile.default_content_settings.popups": 0,
+            "profile.default_content_setting_values.notifications": 2,
         },
     )
     try:
@@ -122,6 +139,46 @@ def build_driver(download_dir: str) -> webdriver.Edge:
         pass
 
     return driver
+
+
+def set_cookies(driver: webdriver.Edge) -> None:
+    """设置登录Cookie - 从文件读取"""
+    project_dir = os.path.abspath(os.path.dirname(__file__))
+    cookies_file = os.path.join(project_dir, "cnki_cookies.json")
+    
+    if not os.path.exists(cookies_file):
+        print("⚠️ Cookie文件不存在，请先运行 export_cookies.py 导出Cookie")
+        return
+    
+    try:
+        with open(cookies_file, 'r', encoding='utf-8') as f:
+            cookies = json.load(f)
+        
+        # 先访问知网建立会话
+        try:
+            driver.get("https://www.cnki.net/")
+            time.sleep(2)
+        except Exception:
+            pass
+        
+        # 使用CDP命令设置cookie
+        for cookie in cookies:
+            try:
+                # CDP命令设置cookie
+                driver.execute_cdp_cmd("Network.setCookie", {
+                    "name": cookie.get("name"),
+                    "value": cookie.get("value"),
+                    "domain": cookie.get("domain", "cnki.net"),
+                    "path": cookie.get("path", "/"),
+                })
+                print(f"Cookie设置成功: {cookie['name']}")
+            except Exception as e:
+                print(f"设置Cookie失败: {cookie.get('name')}, {e}")
+                
+        print(f"✅ 共导入 {len(cookies)} 个Cookie")
+        
+    except Exception as e:
+        print(f"读取Cookie文件失败: {e}")
 
 
 def wait_human_verification(driver: webdriver.Edge, seconds: int) -> None:
@@ -439,6 +496,18 @@ def main() -> int:
     adv_url = "https://kns.cnki.net/kns8/AdvSearch?dbcode=CFLS"
 
     driver = build_driver(downloads_dir)
+    
+    # 先尝试访问知网首页（即使失败也要尝试，让driver建立会话）
+    try:
+        print("正在初始化浏览器会话...")
+        driver.get("https://www.cnki.net/")
+        time.sleep(3)
+    except Exception as e:
+        print(f"初始化会话: {e}")
+    
+    # 设置登录Cookie
+    set_cookies(driver)
+    
     try:
         print("将打开知网高级检索页面；如出现安全验证，请在浏览器中手动完成。")
         print(f"安全验证等待时间: {args.verify_wait} 秒")

@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+venv/
+__pycache__/
+*.pyc
+
+# Build outputs
+dist/
+build/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Browser profiles (非常重要！)
+edge_profile/
+edge_profile_*/
+
+# Downloads and temp
+downloads/
+*.csv
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+
+# Database
+cnki_spider_db.sql
+*.sql
+
+# Docker
+docker-compose.override.yml

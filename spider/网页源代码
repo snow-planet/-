@@ -1,0 +1,1925 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    
+    <title>高级检索-中国知网</title>
+    
+    
+        <link rel="stylesheet"
+              href="https://piccache.cnki.net/2022/nxgp/kns8/20260316v2/chs/twocolumnsearch/css_min/kindex.min.css">
+        <link rel="stylesheet"
+              href="https://piccache.cnki.net/2022/nxgp/kns8/20260316v2/chs/twocolumnsearch/css_min/public.min.css">
+        <link rel="stylesheet"
+              href="https://piccache.cnki.net/2022/nxgp/kns8/20260316v2/chs/twocolumnsearch/css_min/layout.min.css">
+<!--        <link rel="stylesheet"-->
+<!--              th:href="${@pageHtmlOutUrlProperties.getPicCacheUrl()+'/'+@viewServices.cssPrefix()+'/css_min/layer.min.css'}">-->
+        <link rel="stylesheet"
+              href="https://piccache.cnki.net/2022/nxgp/kns8/20260316v2/chs/twocolumnsearch/css_min/templatecommon.min.css">
+        <link rel="stylesheet"
+              href="https://piccache.cnki.net/2022/nxgp/kns8/20260316v2/chs/twocolumnsearch/css_min/imglist_top.min.css">
+    
+    <script type="text/javascript" src="https://piccache.cnki.net/2022/nxgp/kns8/20260316v2/scripts/common/jquery-3.7.1.min.js"></script>
+    <script type="text/javascript">
+        var APPPATH = "\/kns8s";
+        var PICCACHEURL = "https:\/\/piccache.cnki.net\/2022\/nxgp\/kns8\/20260316v2";
+        var UNIPLATFORM = "NZKPT";
+        var LANGUAGE = "CHS";
+    </script>
+    <meta charset="UTF-8">
+    
+    
+    
+        <link rel="stylesheet"
+              href="https://piccache.cnki.net/2022/nxgp/kns8/20260316v2/chs/twocolumnsearch/css_min/gradesearch.min.css">
+        <link rel="stylesheet"
+              href="https://piccache.cnki.net/2022/nxgp/kns8/20260316v2/chs/twocolumnsearch/css_min/jquery.datetimepicker.min.css">
+
+    
+</head>
+<body>
+<div id="ModuleHeader">
+  <header>
+    <script type="text/javascript"
+            src="https://piccache.cnki.net/2022/nxgp/kns8/20260316v2/scripts/common/jquery-3.7.1.min.js"></script>
+    <input type="hidden" id="RecSysAPI" value="https://recsys.cnki.net/RCDService"/>
+    <input type="hidden" id="ScholarAPI" value="https://scholar.cnki.net/api/detail/url/"/>
+    <input id="versionid" type="hidden" value="">
+    <input type="hidden" value="/restapi/usercenter-api/v1/" id="userCenterUrl">
+    <input type="hidden" value="" id="wanProxyUrl">
+    <input type="hidden" value="https://kns.cnki.net/openapi/usercenter-api/v1/" id="userCenterUrlV2">
+    <input type="hidden" value="36c8848550a147f18be0746277febbbf" id="restApiToken">
+    <input type="hidden" value="36583a2e-653b-45d0-a66a-fb7762c5810e" id="restApiClientId">
+    <input id="applogid" type="hidden" value="https://support.cnki.net/applog/front">
+    <input type="hidden" id="persionsets">
+    
+    
+        <script type="text/javascript"
+                src="https://piccache.cnki.net/2022/nxgp/kns8/20260316v2/scripts/min/message.chs.min.js"></script>
+        <script type="text/javascript" src="https://piccache.cnki.net/2022/nxgp/kns8/20260316v2/scripts/min/header.v3.min.js"></script>
+        <script type="text/javascript"
+                src="https://piccache.cnki.net/2022/nxgp/kns8/20260316v2/scripts/min/crypto-js.min.js"></script>
+    
+    <script type="text/javascript"
+            src="https://piccache.cnki.net/2022/nxgp/head/20260121v1/loginhead/loginhead.js">
+    </script>
+    <script type="text/javascript">
+        FUNCTION_LOGINHEAD.load("header");
+    </script>
+</header>
+</div>
+
+<div class="module-main">
+
+    <div id="ModuleSearch">
+        <div class="search-box">
+            <div class="content">
+                <div class="search-left">
+
+                    <input type="hidden" id="scdbCondition"/>
+                    <input type="hidden" id="advType" value="gradeSearch"/>
+                </div>
+                <!--search-left-->
+                <ul class="search-types">
+                    <input type="hidden" id="WD0FTY92" value="gradeSearch"/><input type="hidden" id="RMJLXHZ3" value="gradeSearch"/><input type="hidden" id="1UR4K4HZ" value="gradeSearch"/><input type="hidden" id="NB3BWEHK" value="gradeSearch"/><input type="hidden" id="J708GVCE" value="gradeSearch"/><input type="hidden" id="OORPU5FE" value="gradeSearch"/><input type="hidden" id="YSTT4HG0" value="gradeSearch"/><input type="hidden" id="JQIRZIYA" value="gradeSearch"/><input type="hidden" id="BPBAFJ5S" value="gradeSearch"/><input type="hidden" id="XVLO76FD" value="gradeSearch"/><input type="hidden" id="ML4DRIDX" value="gradeSearch"/><input type="hidden" id="U8J8LYLV" value="gradeSearch"/><input type="hidden" id="LSTPFY1C" value="gradeSearch"/><input type="hidden" id="HR1YT1Z9" value="gradeSearch"/><input type="hidden" id="R79MZMCB" value="gradeSearch"/><input type="hidden" id="JUP3MUPD" value="gradeSearch"/><input type="hidden" id="MPMFIG1A" value="gradeSearch"/><input type="hidden" id="HHCPM1F8" value="gradeSearch"/><input type="hidden" id="EMRPGLPA" value="gradeSearch"/><input type="hidden" id="VUDIXAIY" value="gradeSearch"/><input type="hidden" id="WQ0UVIAA" value="gradeSearch"/><input type="hidden" id="8JBZLDJQ" value="gradeSearch"/><input type="hidden" id="LIQN9Z3G" value="gradeSearch"/><input type="hidden" id="BLZOG7CK" value="gradeSearch"/><input type="hidden" id="PWFIRAGL" value="gradeSearch"/><input type="hidden" id="NN3FJMUV" value="gradeSearch"/><input type="hidden" id="NLBO1Z6R" value="gradeSearch"/><input type="hidden" id="S81HNSV3" value="gradeSearch"/><input type="hidden" id="T2VC03OH" value="gradeSearch"/>
+
+                </ul>
+                <div class="search-classify">
+                    <ul class="search-classify-menu">
+                        <li class="link">
+                            <a id="searchset" class="btn-search-set" onclick="searchSet()">检索设置</a>
+                        </li>
+                        <input type="hidden" id="sentenceSearch" value="句子检索"/>
+                        <li name="gradeSearch" class="active">高级检索</li>
+                        <li name="majorSearch">专业检索</li>
+                        <li name="authorSearch">作者发文检索</li>
+                        <li name="sentenceSearch">句子检索</li>
+                        <li name="changeDb" style="display:none"></li>
+                    </ul>
+
+
+                    <div class="search-classify-content">
+                        <!--默认检索类型-->
+                        <input type="hidden" id="defaultSearchType">
+                        <!--高级检索 start-->
+                        <div class="grade-search-content"><div>
+<!DOCTYPE html>
+<html lang="en">
+<div class="search-mainbox is-off">
+    <a href="javascript:void(0)" class="btn-fold is-hidden"></a>
+    <div class="search-middle">
+        <div>
+            <!-- 高级检索 -->
+            <div class="gradeSearch">
+                <div>
+                    <dl id="gradetxt" class="inputs-list" data-seq="3" data-maxlen="10" data-minLen="3" data-optimize="true">
+                        
+                            <dt></dt>
+                            <dd>
+                                <div class="nological"></div>
+                                
+                                <div class="input-box">
+                                    <div class="sort reopt">
+                                        <div class="sort-default">
+                                            <span value="SU" data-opter="TOPRANK" data-value="SU">主题</span>
+                                            <i class="icon-sort"></i>
+                                        </div>
+                                    </div>
+                                    <span class="btn-clear" style="display: none;">×</span>
+                                    <input type="text" autocomplete="off" maxlength="120" data-tipid=gradetxt-1 value="">
+                                    <div class="sort special">
+                                    <div class="sort-default">
+                                        <span value="=">精确</span>
+                                        
+                                            <em>∨</em>
+                                        </div>
+                                        <ul class="sort-list" mode="DEFAULT">
+                                            <li class="cur"><a value="=">精确</a></li>
+                                            <li><a value="%">模糊</a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                                
+                            </dd>
+                        
+                            <dt></dt>
+                            <dd>
+                                
+                                <div class="sort logical">
+                                    <div class="sort-default">
+                                               <span value="AND">AND</span>
+                                        <em>∨</em>
+                                    </div>
+                                    <ul class="sort-list">
+                                        <li class="cur"><a href="javascript:void(0);" value="AND">AND</a></li>
+                                        <li><a href="javascript:void(0);" value="OR">OR</a></li>
+                                        <li><a href="javascript:void(0);" value="NOT">NOT</a></li>
+                                    </ul>
+                                </div>
+                                <div class="input-box">
+                                    <div class="sort reopt">
+                                        <div class="sort-default">
+                                            <span value="AU" data-opter="DEFAULT" data-value="AU">作者</span>
+                                            <i class="icon-sort"></i>
+                                        </div>
+                                    </div>
+                                    <span class="btn-clear" style="display: none;">×</span>
+                                    <input type="text" autocomplete="off" maxlength="120" data-tipid=gradetxt-2 value="">
+                                    <div class="sort special">
+                                    <div class="sort-default">
+                                        <span value="=">精确</span>
+                                        
+                                            <em>∨</em>
+                                        </div>
+                                        <ul class="sort-list" mode="BOTH">
+                                            <li class="cur"><a value="=">精确</a></li>
+                                            <li><a value="%">模糊</a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                                <a class="icon-btn del-group" href="javascript:void(0)">-</a>
+                            </dd>
+                        
+                            <dt><a class="icon-btn add-group" href="javascript:void(0)" maxCount="10">+</a></dt>
+                            <dd>
+                                
+                                <div class="sort logical">
+                                    <div class="sort-default">
+                                               <span value="AND">AND</span>
+                                        <em>∨</em>
+                                    </div>
+                                    <ul class="sort-list">
+                                        <li class="cur"><a href="javascript:void(0);" value="AND">AND</a></li>
+                                        <li><a href="javascript:void(0);" value="OR">OR</a></li>
+                                        <li><a href="javascript:void(0);" value="NOT">NOT</a></li>
+                                    </ul>
+                                </div>
+                                <div class="input-box">
+                                    <div class="sort reopt">
+                                        <div class="sort-default">
+                                            <span value="LY" data-opter="TOPRANK" data-value="LY">文献来源</span>
+                                            <i class="icon-sort"></i>
+                                        </div>
+                                    </div>
+                                    <span class="btn-clear" style="display: none;">×</span>
+                                    <input type="text" autocomplete="off" maxlength="120" data-tipid=gradetxt-3 value="">
+                                    <div class="sort special">
+                                    <div class="sort-default">
+                                        <span value="=">精确</span>
+                                        
+                                            <em>∨</em>
+                                        </div>
+                                        <ul class="sort-list" mode="BOTH">
+                                            <li class="cur"><a value="=">精确</a></li>
+                                            <li><a value="%">模糊</a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                                <a class="icon-btn del-group" href="javascript:void(0)">-</a>
+                            </dd>
+                        
+                        
+                            <!--显示匹配模式-->
+                            <input type="hidden" id="displayMatchMode"
+                                   value="true">
+                        
+                    </dl>
+                </div>
+            </div>
+
+            <!-- 专业检索 -->
+            <textarea class="textarea-major majorSearch" style="display: none"></textarea>
+            <!--显示帮助提示-->
+            <input type="hidden" id="supportHelp" value="true">
+
+            <!-- 作者发文检索 -->
+            <div class="authorSearch" style="display: none">
+                <div>
+                    <dl id="autxt"
+                        class="inputs-list" data-seq="2" data-maxlen="5" data-minLen="2" data-optimize="true">
+                        
+                            <dt></dt>
+                            <dd>
+                                <div class="nological"></div>
+                                
+                                <div class="input-box">
+                                    <div class="sort reopt">
+                                        <div class="sort-default">
+                                            <span value="AU" data-opter="DEFAULT" data-value="AU">作者</span>
+                                            <i class="icon-sort"></i>
+                                        </div>
+                                    </div>
+                                    <span class="btn-clear" style="display: none;">×</span>
+                                    <input type="text" autocomplete="off" maxlength="120"
+                                           data-tipid=gradetxt-1
+                                           value="">
+                                    <div class="sort special">
+                                        <div class="sort-default">
+                            <span value="=">精确</span>
+                                            
+                                            <em>∨</em>
+                                        </div>
+                                        <ul class="sort-list" mode="BOTH">
+                                            <li class="cur"><a value="=">精确</a></li>
+                                            <li><a value="%">模糊</a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                                
+                            </dd>
+                        
+                            <dt><a class="icon-btn add-group" href="javascript:void(0)" maxCount="5">+</a></dt>
+                            <dd>
+                                
+                                <div class="sort logical">
+                                    <div class="sort-default">
+                                               <span value="AND">AND</span>
+                                        <em>∨</em>
+                                    </div>
+                                    <ul class="sort-list">
+                                        <li class="cur"><a href="javascript:void(0);" value="AND">AND</a></li>
+                                        <li><a href="javascript:void(0);" value="OR">OR</a></li>
+                                        <li><a href="javascript:void(0);" value="NOT">NOT</a></li>
+                                    </ul>
+                                </div>
+                                <div class="input-box">
+                                    <div class="sort reopt">
+                                        <div class="sort-default">
+                                            <span value="AF" data-opter="FUZZY" data-value="AF">作者单位</span>
+                                            <i class="icon-sort"></i>
+                                        </div>
+                                    </div>
+                                    <span class="btn-clear" style="display: none;">×</span>
+                                    <input type="text" autocomplete="off" maxlength="120"
+                                           data-tipid=gradetxt-2
+                                           value="">
+                                    <div class="sort special">
+                                        <div class="sort-default">
+                            
+                                            <span value="%">模糊</span>
+                                            <em>∨</em>
+                                        </div>
+                                        <ul class="sort-list" mode="BOTH">
+                                            <li class="cur"><a value="=">精确</a></li>
+                                            <li><a value="%">模糊</a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                                
+                            </dd>
+                        
+                        
+                            <!--显示匹配模式-->
+                            <input type="hidden" id="displayMatchMode"
+                                   value="true">
+                        
+                    </dl>
+                </div>
+            </div>
+
+            <!-- 句子检索 -->
+            <div class="sentenceSearch" style="display: none">
+                <div>
+                    <dl class="inputs-list inputs-list-sentence">
+                        <dd>
+                            <div class="nological"></div>
+                            <label>在全文</label>
+                            <div class="sort sort-sentence">
+                                <div class="sort-default">
+                                    <span value="NEAR">同一句</span>
+                                    <em>∨</em>
+                                </div>
+                                <ul class="sort-list">
+                                    <li class="cur"><a href="javascript:void(0);" value="NEAR">同一句</a></li>
+                                    <li><a href="javascript:void(0);" value="SEN">同一段</a></li>
+                                </ul>
+                            </div>
+                            <label>话中，含有</label>
+                            <input type="text" autocomplete="off" maxlength="120" id="sen_1_value1">
+                            <label>和</label>
+                            <input type="text" autocomplete="off" maxlength="120" id="sen_1_value2">
+                            <label>的文章</label>
+                        </dd>
+                        <dd>
+                            <div class="sort logical">
+                                <div class="sort-default">
+                                           <span value="AND">AND</span>
+                                    <em>∨</em>
+                                </div>
+                                <ul class="sort-list">
+                            <li class="cur"><a href="javascript:void(0);" value="AND">AND</a></li>
+                                    <li><a href="javascript:void(0);" value="OR">OR</a></li>
+                                    <li><a href="javascript:void(0);" value="NOT">NOT</a></li>
+                                </ul>
+                            </div>
+                            <label>在全文</label>
+                            <div class="sort sort-sentence">
+                                <div class="sort-default">
+                                    <span value="SEN">同一段</span>
+                                    <em>∨</em>
+                                </div>
+                                <ul class="sort-list">
+                                    <li><a href="javascript:void(0);" value="NEAR">同一句</a></li>
+                                    <li class="cur"><a href="javascript:void(0);" value="SEN">同一段</a></li>
+                                </ul>
+                            </div>
+                            <label>话中，含有</label>
+                            <input type="text" autocomplete="off" maxlength="120">
+                            <label>和</label>
+                            <input type="text" autocomplete="off" maxlength="120">
+                            <label>的文章</label>
+                        </dd>
+                    </dl>
+                </div>
+            </div>
+        </div>
+
+        <!--扩展-->
+        <div class="extend">
+            <!--            范围拓展-->
+            <div class="extend-indent-labels">
+                <span class="colorful-lable">
+                    <label class="sign">
+                        <input type="checkbox" name="OA出版" value="OA=1">OA出版</input>
+                    </label>
+                    <label class="sign">
+                        <input type="checkbox" name="网络首发" value="WLSF=2 || NOT!WXZT=2">网络首发</input>
+                    </label>
+                    <label class="sign">
+                        <input type="checkbox" value="NPM=ZQ">增强出版</input>
+                    </label>
+                </span>
+
+                <span class="default-label">
+                    <span class="split-line"></span>
+                    <label>
+                        <input type="checkbox" value="JJWX=Y">基金文献</input>
+                    </label>
+                </span>
+
+                <!--中英文扩展-->
+                <span class="expansion extend-label">
+                        <span class="split-line"></span>
+                            <!--显示中英文扩展-->
+                        <label>
+                                <input type="checkbox" data-id="EN" name="onlyChecked" value="1"
+                                       checked="checked">中英文扩展</input>
+                        </label>
+                            <!--显示同义词扩展-->
+                        <label>
+                                <input type="checkbox" data-id="TY" name="onlyChecked" value="2">同义词扩展</input>
+                        </label>
+                        <span>
+                                <!--                            高级检索-->
+                                <!--默认中英文扩展-->
+                            <input type="hidden" class="gradeSearch defaultBilingualExtra" value="true">
+                                <!--支持中英文扩展-->
+                            <input type="hidden" class="gradeSearch supportBilingualExtra" value="true">
+                                <!--默认同义词扩展-->
+                            <input type="hidden" class="gradeSearch defaultSynonymExtra" value="false">
+                                <!--支持同义词扩展-->
+                            <input type="hidden" class="gradeSearch supportSynonymExtra" value="true">
+                                <!--                            专业检索-->
+                                <!--默认中英文扩展-->
+                            <input type="hidden" class="majorSearch defaultBilingualExtra" value="true">
+                                <!--支持中英文扩展-->
+                            <input type="hidden" class="majorSearch supportBilingualExtra" value="true">
+                                <!--默认同义词扩展-->
+                            <input type="hidden" class="majorSearch defaultSynonymExtra" value="false">
+                                <!--支持同义词扩展-->
+                            <input type="hidden" class="majorSearch supportSynonymExtra" value="true">
+                                <!--                            作者检索-->
+                                <!--默认中英文扩展-->
+                            <input type="hidden" class="authorSearch defaultBilingualExtra" value="false">
+                                <!--支持中英文扩展-->
+                            <input type="hidden" class="authorSearch supportBilingualExtra" value="false">
+                                <!--默认同义词扩展-->
+                            <input type="hidden" class="authorSearch defaultSynonymExtra" value="false">
+                                <!--支持同义词扩展-->
+                            <input type="hidden" class="authorSearch supportSynonymExtra" value="false">
+                                <!--                            句子检索-->
+                                <!--默认中英文扩展-->
+                            <input type="hidden" class="sentenceSearch defaultBilingualExtra" value="false">
+                                <!--支持中英文扩展-->
+                            <input type="hidden" class="sentenceSearch supportBilingualExtra" value="false">
+                                <!--默认同义词扩展-->
+                            <input type="hidden" class="sentenceSearch defaultSynonymExtra" value="false">
+                                <!--支持同义词扩展-->
+                            <input type="hidden" class="sentenceSearch supportSynonymExtra" value="false">
+
+                        </span>
+               </span>
+            </div>
+            <!--            时间范围-->
+            <div class="extend-row">
+                <b class="tit">时间范围：</b>
+
+                <!--日历日期 start-->
+                <div class="tit-date-box">
+                    <span class="subtit" value="PT">发表时间</span>
+                    <input class="publishdate" autocomplete="off" type="text" readonly maxlength="10">
+                    <i>--</i>
+                    <input class="publishdate" autocomplete="off" type="text" readonly maxlength="10">
+                    <!--value=@{DateTime.Now.ToString("yyyy-MM-dd")}-->
+                    <input type="hidden" value="2026-03-19"/>
+                </div>
+                <!--日历日期 end-->
+                <div class="tit-dropdown-box">
+                    <span class="subtit" value="RT">更新时间</span>
+                    <div class="sort">
+                        <div class="sort-default">
+                            <span>不限</span>
+                            <em>∨</em>
+                        </div>
+                        
+                        <ul class="sort-list">
+                            <li class="cur unlimited"><a value="">不限</a></li>
+                            <li>
+                                <a value="2026-03-12|2026-03-19">最近一周</a></li>
+                            <li>
+                                <a value="2026-02-19|2026-03-19">最近一月</a></li>
+                            <li>
+                                <a value="2025-09-19|2026-03-19">最近半年</a></li>
+                            <li>
+                                <a value="2025-03-19|2026-03-19">最近一年</a></li>
+                            <li>
+                                <a value="2026-01-01|2026-03-19">今年迄今</a></li>
+                            <li>
+                                <a value="2025-01-01|2025-12-31">上一年度</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="search-buttons">
+            <a class="btn-reset" href="javascript:void(0);">重置条件</a>
+            <input type="button" class="btn-search" value="检索">
+            <a class="btn-result-search is-hide btn-advResult-search" href="javascript:void(0)">结果中检索</a>
+        </div>
+    </div>
+</div>
+<div class="search-sidebar-b">
+    <!--右侧推荐-->
+    <dl class="default-info">
+        <!-- 文献库 -->
+        <div>
+            <div class="gradeSearch">
+                <dt class="default-tit"><span>高级检索使用方法：</span><a
+                        href="http://piccache.cnki.net/index/helper/manuals.html#frame2-1-2" target="_blank"
+                        title="查看详细说明">&gt;&gt;</a>
+                </dt>
+                <dd>
+                    <p>高级检索支持使用运算符*、+、-、''、""、()进行同一检索项内多个检索词的组合运算，检索框内输入的内容不得超过120个字符。</p>
+                    <p> 输入运算符*(与)、+(或)、-(非)时，前后要空一个字节，优先级需用英文半角括号确定。</p>
+                    <p>
+                        若检索词本身含空格或*、+、-、()、/、%、=等特殊符号，进行多词组合运算时，为避免歧义，须将检索词用英文半角单引号或英文半角双引号引起来。
+                    </p>
+                </dd>
+                <dt class="default-subtit"> 例如：</dt>
+                <dd>
+                    <p class="major-p">（1）篇名检索项后输入：神经网络 * 自然语言，可以检索到篇名包含“神经网络”及“自然语言”的文献。</p>
+                    <p class="major-p">（2）主题检索项后输入：(锻造 + 自由锻) * 裂纹，可以检索到主题为“锻造”或“自由锻”，且有关“裂纹”的文献。</p>
+                    <p class="major-p">（3）如果需检索篇名包含“digital library”和“information service”的文献，在篇名检索项后输入：'digital
+                        library' *
+                        'information service'。</p>
+                    <p class="major-p">（4）如果需检索篇名包含“2+3”和“人才培养”的文献，在篇名检索项后输入：'2+3' * 人才培养。</p>
+                </dd>
+            </div>
+            <div class="majorSearch" style="display: none">
+                <dt class="default-tit"><span>专业检索使用方法：</span><a
+                        href="https://piccache.cnki.net/2022/kdn/index/helper/manual.html#frame2-1-3" target="_blank"
+                        title="查看详细说明">&gt;&gt;</a>
+                </dt>
+                <dt class="default-subtit"><span>可检索字段：</span></dt>
+                <dd>
+                    <p class="major-p">SU=主题, TKA=篇关摘, KY=关键词, TI=篇名, FT=全文, AU=作者, FI=第一作者, RP=通讯作者, AF=作者单位, FU=基金, AB=摘要, CO=小标题, RF=参考文献, CLC=分类号, LY=文献来源, DOI=DOI, CF=被引频次 </p>
+                </dd>
+                <dt class="default-subtit">示例：</dt>
+                <dd>
+                    <p class="major-p">1）TI='生态' and KY='生态文明' and (AU % '陈' + '王' )
+                        可以检索到篇名包括“生态”并且关键词包括“生态文明”并且作者为“陈”姓和“王”姓的所有文章；</p>
+                    <p class="major-p">2）SU='北京' * '奥运' and FT='环境保护' 可以检索到主题包括“北京”及“奥运”并且全文中包括“环境保护”的信息；</p>
+                    <p class="major-p">3）SU=('经济发展' + '可持续发展') * '转变' - '泡沫'
+                        可检索“经济发展”或“可持续发展”有关“转变”的信息，并且可以去除与“泡沫”有关的部分内容。</p>
+                </dd>
+            </div>
+            <div class="authorSearch" style="display: none">
+                <dt class="default-tit"><span>作者发文检索使用方法：</span><a
+                        href="http://piccache.cnki.net/index/helper/manuals.html#frame2-1-3" target="_blank"
+                        title="查看详细说明">&gt;&gt;</a>
+                </dt>
+                <dd class="default-tip">通过作者姓名、单位等信息，查找作者发表的文献及被引和下载情况。</dd>
+                <dt class="default-subtit"><span>检索字段介绍：</span></dt>
+                <dd>
+                    <h6><i></i><span>作者/第一作者/通讯作者：</span></h6>
+                    <p>输入作者姓名，可在下方引导列表中根据机构名称进行勾选，精准定位。</p>
+                    <h6><i></i><span>作者单位：</span></h6>
+                    <p>输入作者单位名称，选择精确或模糊匹配方式，点击检索键，即可按条件要求检索出相应文献。</p>
+                </dd>
+            </div>
+            <div class="sentenceSearch" style="display: none">
+                <dt class="default-tit"><span>句子检索使用方法：</span><a
+                        href="http://piccache.cnki.net/index/helper/manuals.html#frame2-1-4" target="_blank"
+                        title="查看详细说明">&gt;&gt;</a>
+                </dt>
+                <dd class="default-tip">通过输入的两个检索词，查找同时包含这两个词的句子，找到有关事实的问题答案。</dd>
+                <dt class="default-subtit"><span>检索字段介绍：</span></dt>
+                <dd>
+                    <h6><i></i><span>同一句：</span></h6>
+                    <p>包含1个断句标点（句号、问号、感叹号或省略号）。</p>
+                </dd>
+                <dd>
+                    <h6><i></i><span>同一段：</span></h6>
+                    <p>20句之内。</p>
+                </dd>
+            </div>
+            
+        </div>
+    </dl>
+    <!--推荐-->
+    <div class="recommend-info is-hide prototype">
+        <i class="icon-triangle" style="top:89px"></i>
+        <h5><span class="reopt-tit"></span></h5>
+        <p>相关推荐如下，选择后，可在检索条件中查看</p>
+        <h6><span></span><a class="btn-clear-selected" href="javascript:void(0);">清除</a></h6>
+        <ul class="recommendList"></ul>
+        <div class="btn-morefund" style="display:none">
+            <a href="javascript:void(0)">点击加载更多</a>
+        </div>
+        <div class="search-page" style="display:none">
+            <a class="but-l">&lt;</a>
+            <b>1</b> / <em>10</em>
+            <a class="but-r">&gt;</a>
+        </div>
+    </div>
+</div>
+<div class="clearfix"></div>
+</body>
+</html>
+</div></div>
+                        <!--                    收起之后dom结构-->
+                        <div class="journal enhance-introduce right" style="display: none;">
+                            <a href="help/enhancePublishing" target="_blank">新型出版模式介绍<span class="icon-jt">➜</span></a>
+                        </div>
+                        <div class="search-condition" style="display: none;">
+                            <div class="input-box">
+                                <div class="sort reopt">
+                                    <div class="sort-default">
+                                        <span>主题</span>
+                                        <i class="icon-sort"></i>
+                                    </div>
+                                </div>
+                                <!--reopt-->
+                                <span class="btn-clear" style="display: none;">×</span>
+                                <input aria-label="#" type="text" autocomplete="off" maxlength="120" value="">
+                                <div class="sort special disableclick">
+                                    <div class="sort-default">
+                                        <span>精确</span>
+                                        <em>∨</em>
+                                    </div>
+                                    <ul class="sort-list" style="display: none;">
+                                        <li class="cur"><a value="=">精确</a></li>
+                                        <li><a value="%">模糊</a></li>
+                                    </ul>
+                                </div><!--mode-->
+                            </div>
+                            <input class="search-btn" type="button" value="检索" title="检索"/>
+                            <a class="btn-result-search btn-advResult-search" href="javascript:void(0)">结果中检索</a>
+                            <div class="clear"></div>
+                            <a aria-label="#" href="javascript:void(0)" class="btn-unfold"><i class="icon-unfold"></i></a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+        <div><!DOCTYPE html>
+<html lang="en">
+<div class="top-doctype">
+    <div class="content">
+        <input type="hidden" id="isscdb" value="0">
+        <input type="hidden" id="classid" value="WD0FTY92">
+        <input type="hidden" id="resource" value="CROSSDB">
+        <input type="hidden" id="rlang" value="CHINESE">
+        <input type="hidden" id="ilr" value="0">
+        <input type="hidden" id="displayMode" value="listmode">
+        <div class="all-box cur zk-zh">
+            <a data-id="all"
+               class="all" name="classify" href="javascript:void(0)" classid="WD0FTY92" resource="CROSSDB" data-showbtn="true" data-lang="Both" isDefault="true" data-en="WWJD,IPFD,WWPD,WWBD,SOSD" data-chs="CJFQ,CAPJ,ZHYX,CJTL,CDFD,CMFD,CPFD,IPFD,CPVD,CCND,WBFD,SCSF,SCHF,SCSD,SNAD,CCJD,CJFN,CCVD" searchable="true" supportAdv="true"
+            ><span>总库</span><em></em></a>
+            <div class="switch-ChEn">
+                <a class="ch" data-val="Chinese">中文</a>
+                <a class="en" data-val="Foreign">外文</a>
+            </div>
+            <input type="hidden" id="CheckedDB" value="YSTT4HG0,LSTPFY1C,JUP3MUPD,MPMFIG1A,EMRPGLPA,WQ0UVIAA,BLZOG7CK,PWFIRAGL,NN3FJMUV,NLBO1Z6R" data-htime="1773909966958">
+        </div>
+
+        <ul class="doctype-menus keji">
+            
+                <li>
+                    
+                    <a href="javascript:void(0)" name="classify" classid="YSTT4HG0" resource="JOURNAL" data-showbtn="true" data-lang="Both" isDefault="false" data-en="WWJD" data-chs="CJFQ,CAPJ,ZHYX,CJTL" searchable="true" supportAdv="true">
+                        <span>学术期刊</span><em></em></a>
+                </li>
+
+                
+
+                
+            
+                
+
+                
+
+                <li class="haschild ">
+                    
+                    <a href='javascript:void(0)' name="classify" classid="LSTPFY1C" resource="DISSERTATION" data-showbtn="false" isDefault="false" data-lang="Chinese" data-chs="CDFD,CMFD" searchable="true" supportAdv="true">
+                        <span>学位论文</span><em></em></a>
+                    <ul>
+                        <li class="is-hide">
+                            <a href="javascript:void(0)" name="classify" classid="LSTPFY1C" resource="DISSERTATION" data-showbtn="false" isDefault="false" data-lang="Chinese" data-chs="CDFD,CMFD" searchable="true" supportAdv="true">
+                                <span>学位论文</span><em></em></a>
+                        </li>
+                        
+                            <li>
+                                
+                                <a href='javascript:void(0)' name="classify" classid="RMJLXHZ3" resource="DISSERTATION" data-showbtn="false" prcode="LSTPFY1C" isDefault="false" data-lang="Chinese" data-chs="CDFD" searchable="true" supportAdv="true">
+                                    <span>博士</span><em></em></a>
+                            </li>
+                        
+                            <li>
+                                
+                                <a href='javascript:void(0)' name="classify" classid="JQIRZIYA" resource="DISSERTATION" data-showbtn="false" prcode="LSTPFY1C" isDefault="false" data-lang="Chinese" data-chs="CMFD" searchable="true" supportAdv="true">
+                                    <span>硕士</span><em></em></a>
+                            </li>
+                        
+
+                    </ul>
+                </li>
+            
+                
+
+                
+
+                <li class="haschild ">
+                    
+                    <a href='javascript:void(0)' name="classify" classid="JUP3MUPD" resource="CONFERENCE" data-showbtn="true" isDefault="false" data-lang="Both" data-en="IPFD,WWPD" data-chs="CPFD,IPFD,CPVD" searchable="true" supportAdv="true">
+                        <span>会议</span><em></em></a>
+                    <ul>
+                        <li class="is-hide">
+                            <a href="javascript:void(0)" name="classify" classid="JUP3MUPD" resource="CONFERENCE" data-showbtn="true" isDefault="false" data-lang="Both" data-en="IPFD,WWPD" data-chs="CPFD,IPFD,CPVD" searchable="true" supportAdv="true">
+                                <span>会议</span><em></em></a>
+                        </li>
+                        
+                            <li>
+                                
+                                <a href='javascript:void(0)' name="classify" classid="1UR4K4HZ" resource="CONFERENCE" data-showbtn="false" prcode="JUP3MUPD" isDefault="false" data-lang="Chinese" data-chs="CPFD" searchable="true" supportAdv="true">
+                                    <span>国内会议</span><em></em></a>
+                            </li>
+                        
+                            <li>
+                                
+                                <a href='javascript:void(0)' name="classify" classid="BPBAFJ5S" resource="CONFERENCE" data-showbtn="false" prcode="JUP3MUPD" isDefault="false" data-lang="Both" data-en="IPFD" data-chs="IPFD" searchable="true" supportAdv="true">
+                                    <span>国际会议</span><em></em></a>
+                            </li>
+                        
+                            <li>
+                                
+                                <a href='javascript:void(0)' name="classify" classid="R79MZMCB" resource="VIDEO" data-showbtn="false" prcode="JUP3MUPD" isDefault="false" data-lang="Chinese" data-chs="CPVD" searchable="true" supportAdv="true">
+                                    <span>会议视频</span><em></em></a>
+                            </li>
+                        
+
+                    </ul>
+                </li>
+            
+                <li>
+                    
+                    <a href="javascript:void(0)" name="classify" classid="MPMFIG1A" resource="NEWSPAPER" data-showbtn="false" data-lang="Chinese" isDefault="false" data-chs="CCND" searchable="true" supportAdv="true">
+                        <span>报纸</span><em></em></a>
+                </li>
+
+                
+
+                
+            
+                <li>
+                    
+                    <a href="javascript:void(0)" name="classify" classid="HHCPM1F8" resource="ALMANAC" data-showbtn="false" data-lang="Chinese" isDefault="false" data-chs="CYFD" searchable="true" supportAdv="true">
+                        <span>年鉴</span><em></em></a>
+                </li>
+
+                
+
+                
+            
+                
+
+                
+
+                <li class="haschild ">
+                    
+                    <a href='javascript:void(0)' name="classify" classid="EMRPGLPA" resource="BOOK" data-showbtn="false" isDefault="false" data-lang="Both" data-en="WWBD" data-chs="WBFD" searchable="true" supportAdv="true">
+                        <span>图书</span><em></em></a>
+                    <ul>
+                        <li class="is-hide">
+                            <a href="javascript:void(0)" name="classify" classid="EMRPGLPA" resource="BOOK" data-showbtn="false" isDefault="false" data-lang="Both" data-en="WWBD" data-chs="WBFD" searchable="true" supportAdv="true">
+                                <span>图书</span><em></em></a>
+                        </li>
+                        
+                            <li>
+                                
+                                <a href='javascript:void(0)' name="classify" classid="J708GVCE" resource="BOOK" data-showbtn="false" prcode="EMRPGLPA" isDefault="false" data-lang="Chinese" data-chs="WBFD" searchable="true" supportAdv="true">
+                                    <span>中文图书</span><em></em></a>
+                            </li>
+                        
+                            <li>
+                                
+                                <a href='javascript:void(0)' name="classify" classid="ML4DRIDX" resource="BOOK" data-showbtn="false" prcode="EMRPGLPA" isDefault="false" data-lang="Foreign" data-en="WWBD" searchable="true" supportAdv="true">
+                                    <span>外文图书</span><em></em></a>
+                            </li>
+                        
+
+                    </ul>
+                </li>
+            
+                
+
+                
+
+                <li class="haschild ">
+                    
+                    <a href='javascript:void(0)' name="classify" classid="VUDIXAIY" resource="PATENT" data-showbtn="false" isDefault="false" data-lang="Both" data-en="SOPD" data-chs="SCPD" searchable="true" supportAdv="true">
+                        <span>专利</span><em></em></a>
+                    <ul>
+                        <li class="is-hide">
+                            <a href="javascript:void(0)" name="classify" classid="VUDIXAIY" resource="PATENT" data-showbtn="false" isDefault="false" data-lang="Both" data-en="SOPD" data-chs="SCPD" searchable="true" supportAdv="true">
+                                <span>专利</span><em></em></a>
+                        </li>
+                        
+                            <li>
+                                
+                                <a href='javascript:void(0)' name="classify" classid="OORPU5FE" resource="PATENT" data-showbtn="false" prcode="VUDIXAIY" isDefault="false" data-lang="Chinese" data-chs="SCPD" searchable="true" supportAdv="true">
+                                    <span>中国专利</span><em></em></a>
+                            </li>
+                        
+                            <li>
+                                
+                                <a href='javascript:void(0)' name="classify" classid="U8J8LYLV" resource="PATENT" data-showbtn="false" prcode="VUDIXAIY" isDefault="false" data-lang="Foreign" data-en="SOPD" searchable="true" supportAdv="true">
+                                    <span>境外专利</span><em></em></a>
+                            </li>
+                        
+
+                    </ul>
+                </li>
+            
+                
+
+                
+
+                <li class="haschild ">
+                    
+                    <a href='javascript:void(0)' name="classify" classid="WQ0UVIAA" resource="STANDARD" data-showbtn="false" isDefault="false" data-lang="Both" data-en="SOSD" data-chs="SCSF,SCHF,SCSD" searchable="true" supportAdv="true">
+                        <span>标准</span><em></em></a>
+                    <ul>
+                        <li class="is-hide">
+                            <a href="javascript:void(0)" name="classify" classid="WQ0UVIAA" resource="STANDARD" data-showbtn="false" isDefault="false" data-lang="Both" data-en="SOSD" data-chs="SCSF,SCHF,SCSD" searchable="true" supportAdv="true">
+                                <span>标准</span><em></em></a>
+                        </li>
+                        
+                            <li>
+                                
+                                <a href='javascript:void(0)' name="classify" classid="NB3BWEHK" resource="STANDARD" data-showbtn="false" prcode="WQ0UVIAA" isDefault="false" data-lang="Chinese" data-chs="SCSF" searchable="true" supportAdv="true">
+                                    <span>国家标准</span><em></em></a>
+                            </li>
+                        
+                            <li>
+                                
+                                <a href='javascript:void(0)' name="classify" classid="XVLO76FD" resource="STANDARD" data-showbtn="false" prcode="WQ0UVIAA" isDefault="false" data-lang="Chinese" data-chs="SCHF" searchable="true" supportAdv="true">
+                                    <span>行业标准</span><em></em></a>
+                            </li>
+                        
+                            <li>
+                                
+                                <a href='javascript:void(0)' name="classify" classid="HR1YT1Z9" resource="STANDARD" data-showbtn="false" prcode="WQ0UVIAA" isDefault="false" data-lang="Both" data-en="SOSD" data-chs="SCSD" searchable="true" supportAdv="true">
+                                    <span>标准题录</span><em></em></a>
+                            </li>
+                        
+                            <li>
+                                <a href="https://r.cnki.net/inds/advsearch?sysid=102" target="_blank" classid="QZCO9HKB" data-showbtn="false" isDefault="false" searchable="false" supportAdv="false">
+                                    <span>企业标准</span><em></em>
+                                </a>
+                                
+                            </li>
+                        
+
+                    </ul>
+                </li>
+            
+                <li class="is-last">
+                    
+                    <a href="javascript:void(0)" name="classify" classid="8JBZLDJQ" resource="LAW_STATUTE" data-showbtn="false" data-lang="Chinese" isDefault="false" data-chs="CLKLP,CLKKP" searchable="true" supportAdv="true">
+                        <span>法律法规</span><em></em></a>
+                </li>
+
+                <li class="is-bottom is-hide">
+                    <a href='javascript:void(0)' name="classify" classid="8JBZLDJQ" resource="LAW_STATUTE" data-showbtn="false" isDefault="false" data-lang="Chinese" data-chs="CLKLP,CLKKP" searchable="true">
+                        <span>法律法规</span><em></em></a>
+                    
+                </li>
+
+                
+            
+                <li class="is-bottom">
+                    
+                    <a href="javascript:void(0)" name="classify" classid="BLZOG7CK" resource="ACHIEVEMENTS" data-showbtn="false" data-lang="Chinese" isDefault="false" data-chs="SNAD" searchable="true" supportAdv="true">
+                        <span>成果</span><em></em></a>
+                </li>
+
+                
+
+                
+            
+                <li class="is-bottom">
+                    
+                    <a href="javascript:void(0)" name="classify" classid="PWFIRAGL" resource="JOURNAL" data-showbtn="false" data-lang="Chinese" isDefault="false" data-chs="CCJD" searchable="true" supportAdv="true">
+                        <span>学术辑刊</span><em></em></a>
+                </li>
+
+                
+
+                
+            
+                <li class="is-bottom">
+                    <a href="https://r.cnki.net/inds/advsearch?sysid=101"
+                       target="_blank" classid="O2RXINIV" data-showbtn="false" isDefault="false" searchable="false" supportAdv="false">
+                        <span>政府文件</span><em></em>
+                    </a>
+                    
+                </li>
+
+                
+
+                
+            
+                <li class="is-bottom">
+                    <a href="https://r.cnki.net/inds/advsearch?sysid=103"
+                       target="_blank" classid="G9R1H3GF" data-showbtn="false" isDefault="false" searchable="false" supportAdv="false">
+                        <span>科技报告</span><em></em>
+                    </a>
+                    
+                </li>
+
+                
+
+                
+            
+                <li class="is-bottom">
+                    <a href="https://r.cnki.net/inds/advsearch?sysid=104"
+                       target="_blank" classid="N779QGNL" data-showbtn="false" isDefault="false" searchable="false" supportAdv="false">
+                        <span>政府采购</span><em></em>
+                    </a>
+                    
+                </li>
+
+                
+
+                
+            
+                <li class="is-bottom">
+                    <a href="http://gongjushu.cnki.net/rbook/"
+                       target="_blank" classid="ZZJR8PBZ" data-showbtn="false" isDefault="false" searchable="false" supportAdv="false">
+                        <span>工具书</span><em></em>
+                    </a>
+                    
+                </li>
+
+                
+
+                
+            
+                <li class="is-bottom">
+                    
+                    <a href="javascript:void(0)" name="classify" classid="NN3FJMUV" resource="JOURNAL" data-showbtn="false" data-lang="Chinese" isDefault="false" data-chs="CJFN" searchable="true" supportAdv="true">
+                        <span>特色期刊</span><em></em></a>
+                </li>
+
+                
+
+                
+            
+                <li class="is-bottom">
+                    
+                    <a href="javascript:void(0)" name="classify" classid="NLBO1Z6R" resource="VIDEO" data-showbtn="false" data-lang="Chinese" isDefault="false" data-chs="CCVD" searchable="true" supportAdv="true">
+                        <span>视频</span><em></em></a>
+                </li>
+
+                
+
+                
+            
+                <li class="is-bottom">
+                    
+                    <a href="javascript:void(0)" name="classify" classid="T2VC03OH" resource="DOCUMENT" data-showbtn="false" data-lang="Both" isDefault="false" data-en="WENKU" data-chs="WENKU" searchable="true" supportAdv="true">
+                        <span>文库</span><em></em></a>
+                </li>
+
+                
+
+                
+            
+            
+                <li style="display: none">
+                    
+                    <a href="javascript:void(0)" name="classify" classid="YSTT4HG0" resource="JOURNAL" data-showbtn="true" data-lang="Both" isDefault="false" data-en="WWJD" data-chs="CJFQ,CAPJ,ZHYX,CJTL" searchable="true" supportAdv="true">
+                        <span>学术期刊</span><em></em></a>
+                </li>
+                
+            
+                
+                <li class="haschild " style="display: none">
+                    <a href='javascript:void(0)' name="classify" classid="LSTPFY1C" resource="DISSERTATION" data-showbtn="false" data-lang="Chinese" isDefault="false" data-chs="CDFD,CMFD" searchable="true" supportAdv="true">
+                        <span>学位论文</span><em></em></a>
+                    <ul>
+                        <li class="is-hide">
+                            <a href="javascript:void(0)" name="classify" classid="LSTPFY1C" resource="DISSERTATION" data-showbtn="false" isDefault="false" data-lang="Chinese" data-chs="CDFD,CMFD" searchable="true" supportAdv="true">
+                                <span>学位论文</span><em></em></a>
+                        </li>
+                        
+                            <li>
+                                
+                                <a href='javascript:void(0)' name="classify" classid="RMJLXHZ3" resource="DISSERTATION" data-showbtn="false" prcode="LSTPFY1C" isDefault="false" data-lang="Chinese" data-chs="CDFD" searchable="true" supportAdv="true">
+                                    <span>博士</span><em></em></a>
+                            </li>
+                        
+                            <li>
+                                
+                                <a href='javascript:void(0)' name="classify" classid="JQIRZIYA" resource="DISSERTATION" data-showbtn="false" prcode="LSTPFY1C" isDefault="false" data-lang="Chinese" data-chs="CMFD" searchable="true" supportAdv="true">
+                                    <span>硕士</span><em></em></a>
+                            </li>
+                        
+
+                    </ul>
+                </li>
+            
+                
+                <li class="haschild " style="display: none">
+                    <a href='javascript:void(0)' name="classify" classid="JUP3MUPD" resource="CONFERENCE" data-showbtn="true" data-lang="Both" isDefault="false" data-en="IPFD,WWPD" data-chs="CPFD,IPFD,CPVD" searchable="true" supportAdv="true">
+                        <span>会议</span><em></em></a>
+                    <ul>
+                        <li class="is-hide">
+                            <a href="javascript:void(0)" name="classify" classid="JUP3MUPD" resource="CONFERENCE" data-showbtn="true" isDefault="false" data-lang="Both" data-en="IPFD,WWPD" data-chs="CPFD,IPFD,CPVD" searchable="true" supportAdv="true">
+                                <span>会议</span><em></em></a>
+                        </li>
+                        
+                            <li>
+                                
+                                <a href='javascript:void(0)' name="classify" classid="1UR4K4HZ" resource="CONFERENCE" data-showbtn="false" prcode="JUP3MUPD" isDefault="false" data-lang="Chinese" data-chs="CPFD" searchable="true" supportAdv="true">
+                                    <span>国内会议</span><em></em></a>
+                            </li>
+                        
+                            <li>
+                                
+                                <a href='javascript:void(0)' name="classify" classid="BPBAFJ5S" resource="CONFERENCE" data-showbtn="false" prcode="JUP3MUPD" isDefault="false" data-lang="Both" data-en="IPFD" data-chs="IPFD" searchable="true" supportAdv="true">
+                                    <span>国际会议</span><em></em></a>
+                            </li>
+                        
+                            <li>
+                                
+                                <a href='javascript:void(0)' name="classify" classid="R79MZMCB" resource="VIDEO" data-showbtn="false" prcode="JUP3MUPD" isDefault="false" data-lang="Chinese" data-chs="CPVD" searchable="true" supportAdv="true">
+                                    <span>会议视频</span><em></em></a>
+                            </li>
+                        
+
+                    </ul>
+                </li>
+            
+                <li style="display: none">
+                    
+                    <a href="javascript:void(0)" name="classify" classid="MPMFIG1A" resource="NEWSPAPER" data-showbtn="false" data-lang="Chinese" isDefault="false" data-chs="CCND" searchable="true" supportAdv="true">
+                        <span>报纸</span><em></em></a>
+                </li>
+                
+            
+                <li style="display: none">
+                    
+                    <a href="javascript:void(0)" name="classify" classid="HHCPM1F8" resource="ALMANAC" data-showbtn="false" data-lang="Chinese" isDefault="false" data-chs="CYFD" searchable="true" supportAdv="true">
+                        <span>年鉴</span><em></em></a>
+                </li>
+                
+            
+                
+                <li class="haschild " style="display: none">
+                    <a href='javascript:void(0)' name="classify" classid="EMRPGLPA" resource="BOOK" data-showbtn="false" data-lang="Both" isDefault="false" data-en="WWBD" data-chs="WBFD" searchable="true" supportAdv="true">
+                        <span>图书</span><em></em></a>
+                    <ul>
+                        <li class="is-hide">
+                            <a href="javascript:void(0)" name="classify" classid="EMRPGLPA" resource="BOOK" data-showbtn="false" isDefault="false" data-lang="Both" data-en="WWBD" data-chs="WBFD" searchable="true" supportAdv="true">
+                                <span>图书</span><em></em></a>
+                        </li>
+                        
+                            <li>
+                                
+                                <a href='javascript:void(0)' name="classify" classid="J708GVCE" resource="BOOK" data-showbtn="false" prcode="EMRPGLPA" isDefault="false" data-lang="Chinese" data-chs="WBFD" searchable="true" supportAdv="true">
+                                    <span>中文图书</span><em></em></a>
+                            </li>
+                        
+                            <li>
+                                
+                                <a href='javascript:void(0)' name="classify" classid="ML4DRIDX" resource="BOOK" data-showbtn="false" prcode="EMRPGLPA" isDefault="false" data-lang="Foreign" data-en="WWBD" searchable="true" supportAdv="true">
+                                    <span>外文图书</span><em></em></a>
+                            </li>
+                        
+
+                    </ul>
+                </li>
+            
+                
+                <li class="haschild " style="display: none">
+                    <a href='javascript:void(0)' name="classify" classid="VUDIXAIY" resource="PATENT" data-showbtn="false" data-lang="Both" isDefault="false" data-en="SOPD" data-chs="SCPD" searchable="true" supportAdv="true">
+                        <span>专利</span><em></em></a>
+                    <ul>
+                        <li class="is-hide">
+                            <a href="javascript:void(0)" name="classify" classid="VUDIXAIY" resource="PATENT" data-showbtn="false" isDefault="false" data-lang="Both" data-en="SOPD" data-chs="SCPD" searchable="true" supportAdv="true">
+                                <span>专利</span><em></em></a>
+                        </li>
+                        
+                            <li>
+                                
+                                <a href='javascript:void(0)' name="classify" classid="OORPU5FE" resource="PATENT" data-showbtn="false" prcode="VUDIXAIY" isDefault="false" data-lang="Chinese" data-chs="SCPD" searchable="true" supportAdv="true">
+                                    <span>中国专利</span><em></em></a>
+                            </li>
+                        
+                            <li>
+                                
+                                <a href='javascript:void(0)' name="classify" classid="U8J8LYLV" resource="PATENT" data-showbtn="false" prcode="VUDIXAIY" isDefault="false" data-lang="Foreign" data-en="SOPD" searchable="true" supportAdv="true">
+                                    <span>境外专利</span><em></em></a>
+                            </li>
+                        
+
+                    </ul>
+                </li>
+            
+                
+                <li class="haschild " style="display: none">
+                    <a href='javascript:void(0)' name="classify" classid="WQ0UVIAA" resource="STANDARD" data-showbtn="false" data-lang="Both" isDefault="false" data-en="SOSD" data-chs="SCSF,SCHF,SCSD" searchable="true" supportAdv="true">
+                        <span>标准</span><em></em></a>
+                    <ul>
+                        <li class="is-hide">
+                            <a href="javascript:void(0)" name="classify" classid="WQ0UVIAA" resource="STANDARD" data-showbtn="false" isDefault="false" data-lang="Both" data-en="SOSD" data-chs="SCSF,SCHF,SCSD" searchable="true" supportAdv="true">
+                                <span>标准</span><em></em></a>
+                        </li>
+                        
+                            <li>
+                                
+                                <a href='javascript:void(0)' name="classify" classid="NB3BWEHK" resource="STANDARD" data-showbtn="false" prcode="WQ0UVIAA" isDefault="false" data-lang="Chinese" data-chs="SCSF" searchable="true" supportAdv="true">
+                                    <span>国家标准</span><em></em></a>
+                            </li>
+                        
+                            <li>
+                                
+                                <a href='javascript:void(0)' name="classify" classid="XVLO76FD" resource="STANDARD" data-showbtn="false" prcode="WQ0UVIAA" isDefault="false" data-lang="Chinese" data-chs="SCHF" searchable="true" supportAdv="true">
+                                    <span>行业标准</span><em></em></a>
+                            </li>
+                        
+                            <li>
+                                
+                                <a href='javascript:void(0)' name="classify" classid="HR1YT1Z9" resource="STANDARD" data-showbtn="false" prcode="WQ0UVIAA" isDefault="false" data-lang="Both" data-en="SOSD" data-chs="SCSD" searchable="true" supportAdv="true">
+                                    <span>标准题录</span><em></em></a>
+                            </li>
+                        
+                            <li>
+                                <a href="https://r.cnki.net/inds/advsearch?sysid=102" target="_blank" classid="QZCO9HKB" data-showbtn="false" isDefault="false" searchable="false" supportAdv="false">
+                                    <span>企业标准</span><em></em>
+                                </a>
+                                
+                            </li>
+                        
+
+                    </ul>
+                </li>
+            
+                <li class="is-last" style="display: none">
+                    
+                    <a href="javascript:void(0)" name="classify" classid="8JBZLDJQ" resource="LAW_STATUTE" data-showbtn="false" data-lang="Chinese" isDefault="false" data-chs="CLKLP,CLKKP" searchable="true" supportAdv="true">
+                        <span>法律法规</span><em></em></a>
+                </li>
+                
+            
+                <li class="is-bottom" style="display: none">
+                    
+                    <a href="javascript:void(0)" name="classify" classid="BLZOG7CK" resource="ACHIEVEMENTS" data-showbtn="false" data-lang="Chinese" isDefault="false" data-chs="SNAD" searchable="true" supportAdv="true">
+                        <span>成果</span><em></em></a>
+                </li>
+                
+            
+                <li class="is-bottom" style="display: none">
+                    
+                    <a href="javascript:void(0)" name="classify" classid="PWFIRAGL" resource="JOURNAL" data-showbtn="false" data-lang="Chinese" isDefault="false" data-chs="CCJD" searchable="true" supportAdv="true">
+                        <span>学术辑刊</span><em></em></a>
+                </li>
+                
+            
+                <li class="is-bottom" style="display: none">
+                    <a href="https://r.cnki.net/inds/advsearch?sysid=101"
+                       target="_blank" classid="O2RXINIV" data-showbtn="false" isDefault="false" searchable="false" supportAdv="false">
+                        <span>政府文件</span><em></em>
+                    </a>
+                    
+                </li>
+                
+            
+                <li class="is-bottom" style="display: none">
+                    <a href="https://r.cnki.net/inds/advsearch?sysid=103"
+                       target="_blank" classid="G9R1H3GF" data-showbtn="false" isDefault="false" searchable="false" supportAdv="false">
+                        <span>科技报告</span><em></em>
+                    </a>
+                    
+                </li>
+                
+            
+                <li class="is-bottom" style="display: none">
+                    <a href="https://r.cnki.net/inds/advsearch?sysid=104"
+                       target="_blank" classid="N779QGNL" data-showbtn="false" isDefault="false" searchable="false" supportAdv="false">
+                        <span>政府采购</span><em></em>
+                    </a>
+                    
+                </li>
+                
+            
+                <li class="is-bottom" style="display: none">
+                    <a href="http://gongjushu.cnki.net/rbook/"
+                       target="_blank" classid="ZZJR8PBZ" data-showbtn="false" isDefault="false" searchable="false" supportAdv="false">
+                        <span>工具书</span><em></em>
+                    </a>
+                    
+                </li>
+                
+            
+                <li class="is-bottom" style="display: none">
+                    
+                    <a href="javascript:void(0)" name="classify" classid="NN3FJMUV" resource="JOURNAL" data-showbtn="false" data-lang="Chinese" isDefault="false" data-chs="CJFN" searchable="true" supportAdv="true">
+                        <span>特色期刊</span><em></em></a>
+                </li>
+                
+            
+                <li class="is-bottom" style="display: none">
+                    
+                    <a href="javascript:void(0)" name="classify" classid="NLBO1Z6R" resource="VIDEO" data-showbtn="false" data-lang="Chinese" isDefault="false" data-chs="CCVD" searchable="true" supportAdv="true">
+                        <span>视频</span><em></em></a>
+                </li>
+                
+            
+                <li class="is-bottom" style="display: none">
+                    
+                    <a href="javascript:void(0)" name="classify" classid="T2VC03OH" resource="DOCUMENT" data-showbtn="false" data-lang="Both" isDefault="false" data-en="WENKU" data-chs="WENKU" searchable="true" supportAdv="true">
+                        <span>文库</span><em></em></a>
+                </li>
+                
+            
+        </ul>
+
+        <a id="more" class="btn-crossDb-search" href="javascript:void(0);" title="更多资源">
+            <i></i>
+        </a>
+    </div>
+    <input type="hidden" id="hidRecommendApi" value="https://kns.cnki.net/sug">
+    
+    
+        <script type="text/javascript" src="https://piccache.cnki.net/2022/nxgp/kns8/20260316v2/scripts/min/common.min.js"></script>
+        <script type="text/javascript" src="https://piccache.cnki.net/2022/nxgp/kns8/20260316v2/scripts/min/cnkisug.min.js"></script>
+        <script type="text/javascript" src="https://piccache.cnki.net/2022/nxgp/kns8/20260316v2/scripts/min/kns.common.min.js"></script>
+        <script type="text/javascript" src="https://piccache.cnki.net/2022/nxgp/kns8/20260316v2/scripts/min/kns.brief.min.js"></script>
+        <script type="text/javascript" src="https://piccache.cnki.net/2022/nxgp/kns8/20260316v2/scripts/min/dblistnew.index.min.js"></script>
+    
+
+</div></div>
+        
+    </div>
+    <div class="module-wrap-content  wrap-content is-filter-off">
+        <div class="module-wrap-aside w256">
+            <!--B03 分组筛选区-->
+            <div id="ModuleGroupFilter">
+                <!-- 分组结果的占位模板-->
+<div class="sidebar-filter">
+    <a class="icon-arrow-filter" style="display:none;"><i></i></a>
+<!--    <div class="kjsk">-->
+<!--        <dl>-->
+<!--            <dt id="btnKjSkTab" class="subtit sidedh-bar">-->
+<!--                <a class="" onclick="clickKjSkTab(this)"-->
+<!--                   style="height:35px;width: 48%;border:1px #eee solid;margin: 1px;"-->
+<!--                   value="kj">科技</a>-->
+<!--                <a class="" onclick="clickKjSkTab(this)"-->
+<!--                   style="height:35px;width: 48%;border:1px #eee solid;margin: 1px;"-->
+<!--                   value="sk">社科</a>-->
+<!--            </dt>-->
+<!--        </dl>-->
+<!--    </div>-->
+    <div id="divGroup" class="sidebar-filter-sort js-condition js-single"></div>
+    <!-- 广告加载阻塞页面，删除，需要改成js异步加载 -->
+     
+    <div id="recommendContent">
+    <div id="recommend2" class="js-condition"></div>
+    <div id="recommend" class="js-condition"></div>
+    </div>
+    <input id="verisonid" type="hidden" value="">
+    <input id="applogid" type="hidden" value="https://support.cnki.net/applog/front">
+    <script>
+        loadScript("https:\/\/a.cnki.net\/adssource\/js\/knsad.js");
+        loadScript("https://tuijian.cnki.net/a/quote/ad.js");
+        function adload() {
+            if($("#briefBox #gridTable").length==0){
+                return;
+            }
+            //广告-当前检索词
+            if ($(".search-input").val() != undefined || $("#txt_search").val() != undefined
+                || $("input[data-tipid='gradetxt-1']").val() != undefined || $("#txt_1_value1").val() != undefined
+                || $(".input1:eq(0)").val() != undefined) {
+                var searchvalue = $("#txt_search").val() || $(".search-input").val()
+                    || $("input[data-tipid='gradetxt-1']").val() || $("#txt_1_value1").val() || $(".input1:eq(0)").val();
+                if ($.trim(searchvalue) != "") {
+                    try {
+                        var version = GetQueryStringByName("version");
+                        if(!version){
+                            version= $("#verisonid").val();
+                        }
+                        if (version && version.toLowerCase() == "kns7") {
+                            $("#recommend,#recommend2").attr("style", "margin-top: 5px;width:214px;height:138px;");
+                        } else {
+                            $("#recommend").attr("style", "width:230px;height:150px;margin-top: 12px;");
+                            $("#recommend2").attr("style", "width:230px;height:150px;margin-top: 5px;");
+                        }
+                        //关闭广告时，按钮上移
+                        $("#recommend,#recommend2").on("mousedown", ".close a", function () {
+                            if(typeof filterFn=="function"){
+                                filterFn.prototype.filterBtnsMoveTop($("#divGroup"));
+                            }
+                        });
+                        if($("#recommend").parents("div.module-wrap-content").hasClass("is-filter-off")){
+                           return;
+                        }
+                        // window.adsContainer.loadAds(searchvalue);
+                        if (typeof adMainContainer == 'object' && typeof adMainContainer.config == 'function') {
+                            var timestamp = Date.parse(new Date());
+                            var t = timestamp + Math.round(Math.random() * 100000);
+                            adMainContainer.removeAd();
+                            var options = { adpot: '0602002', kw:searchvalue, zt: '', w: '230', h: '150', s: '10', pe: 'recommend', wcss: '1' ,t:t}
+                            adMainContainer.config(options);
+                        }
+                        window.adsContainer2.loadAds(searchvalue);
+                    }
+                    catch (e) {
+                        $("#recommend").empty().css("display", "none");
+                        $("#recommend2").empty().css("display", "none");
+                    }
+                }
+                else {
+                    $("#recommend").empty().css("display", "none");
+                    $("#recommend2").empty().css("display", "none");
+                }
+            } else {
+                $("#recommend").empty().css("display", "none");
+                $("#recommend2").empty().css("display", "none");
+            }
+        }
+    </script>
+
+
+    <input type="hidden" id="isGroup" value="true"></input>
+</div>
+
+            </div>
+        </div>
+        <div class="module-wrap-aside main">
+            <div class="result-con-l" style="display: none">
+                <div class="search-his-tip">
+                    <span class="tip-range">检索范围：</span>
+                    <b class="range">总库</b>
+                    <span class="conditions"></span>
+                    <a class="tiphide" style="display: none">×</a>
+                    <input type="hidden" id="scdbfield" value=""/>
+                </div>
+                <a class="btn-subscribe js-haslogin" id="btnSubscribe" href="javascript:void(0)">主题定制</a>
+                <a class="btn-search-his" href="javascript:void(0)">检索历史</a>
+            </div>
+            <!--B02 检索结果区-->
+            <div id="ModuleSearchResult"></div>
+            <!--B05 相关词-->
+            <div id="ModuleRelatedWord">
+                <div class="relevant">
+                    <!DOCTYPE html>
+<html lang="en">
+<ul class="bottom-commend-list">
+    <li class="rlv-word">
+
+    </li>
+</ul>
+</html>
+                </div>
+            </div>
+        </div>
+
+    </div>
+    <!-- 引入可视化分析 全部检索结果分析 要抽出到kvisual 引入这个应该会有相应的变化 现在暂时保留原来C#版本的页面引入 -->
+    <div id="modalBox" style="display:none;">
+    <div class="mask"></div>
+    <div class="visPop">
+        <a href="javascript:void(0);" class="close">X</a>
+        <div class="vpSide">
+            <div class="vpsHd">
+                <label aria-label="#"></label>
+            </div>
+            <div class="vpsBd">
+                <div class="reco">
+                    <div class="item">
+                        <label>数据库：</label><span id="item_database">英文文献</span>
+                    </div>
+                    <div class="item">
+                        <label>检索条件：</label><span id="item_query">标题</span>
+                    </div>
+                    <div class="item">
+                        <label>分布项：</label><span id="item_group">标题</span>
+                    </div>
+                </div>
+                <div class="vpSideShow">
+                    <a href="javascript:void(0);" class="vpsHideBar">&lt;&lt;</a>
+                </div>
+                <div class="filt">
+                    <div class="dispNum">
+                        显示数量：
+                        <span class="sel_cnt"></span></div>
+                    <div class="choose"></div>
+                </div>
+                <div class="cont hidden">
+                    <ul>
+                        <li></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="vpSideHide">
+            <a href="javascript:void(0);" class="vpsHideBar"><label aria-label="#"></label><i>&gt;&gt;</i></a>
+        </div>
+        <div class="vpMain">
+            <div id="chartbox" class="vpChart"></div>
+            <p class="disc" style="display:none;"><label>说明：</label><span class="sp_desc"></span></p>
+            <div class="visual-row">
+                <input id="txtStartYear" type="text" value="" onkeyup="setDateKeyUp(event)"/> <label>——</label> <input
+                    id="txtEndYear" type="text" value="" onkeyup="setDateKeyUp(event)"/> <a id="btnFilterYear"
+                                                                                            href="javascript:void(0)"
+                                                                                            onclick="setDateItem(this,function () {$('#modalBox').find('.close').click();});">筛选</a>
+            </div>
+
+        </div>
+        <script>
+            var version = GetQueryStringByName("version")||$("#versionid").val();
+            if (version && version.toLowerCase() == "kns7") {
+                $("#modalBox .vpMain .visual-row").empty();
+            }
+        </script>
+    </div>
+</div>
+    <input type="hidden" id="hidRecommendApi" value="https://kns.cnki.net/sug">
+    <input type="hidden" id="hidKnaviApi" value="https://t.cnki.net/publication-api/v1/navi">
+    <!--精准推送推荐数据日志记录-->
+    <input type="hidden" value="https://recsys.cnki.net/RCDService/api/Log/UserHitLog" id="userHitUrl">
+    <input type="hidden" value="https://kns.cnki.net/uniapps/journalmarket/v2/downloadLog/single" id="journalMarketDownloadLogUrl">
+    <input type="hidden" id="isFreeLogoEnable" value="false">
+    
+
+    
+        <script type="text/javascript"
+                src="https://piccache.cnki.net/2022/nxgp/kns8/20260316v2/scripts/min/advsearch.min.js"></script>
+        <script type="text/javascript"
+                src="https://piccache.cnki.net/2022/nxgp/kns8/20260316v2/scripts/min/visual.min.js"></script>
+    
+
+</div>
+
+<!--年鉴已对比放入公共模板，防止单个模板的样式影响已对比样式-->
+
+    <link rel="stylesheet" href="https://piccache.cnki.net/2022/nxgp/kns8/20260316v2/chs/twocolumnsearch/css/cyfd/normalize.css">
+    <link rel="stylesheet" href="https://piccache.cnki.net/2022/nxgp/kns8/20260316v2/chs/twocolumnsearch/css/cyfd/compare_template.css">
+    <div id="fixed_right" style="width: 20px;display: none">
+    <span class="open close">》</span>
+    <div id="compare_box" style="display: none">
+        <div class="compare_box_content">
+            <div class="number_illustrate flex">
+                <div>已选<span class="num">0</span>篇文献</div>
+                <span class="delete">清空</span>
+            </div>
+            <div id="compare_main">
+                <div class="tab">
+                    <span class="active">默认</span>
+                </div>
+                <div class="compare_content">
+                    <div class="tab_content">
+
+                    </div>
+
+                </div>
+                <div class="delete-ceng" style="display:none"></div>
+                <div class="is-delete-div" style="display:none" >
+                    <div class="is-delete-tip">提示</div>
+                    <div class="is-delete-halder">
+                        <span class="is-delete-content">是否删除全部文献？</span>
+                        <div class="btn-delete-wrap">
+                            <span class="btn commit">确认</span>
+                            <span class="btn cancel">取消</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+        <div class="button">
+            <button id="compare">开始对比</button>
+        </div>
+    </div>
+    <div>
+        <input type="hidden" id="userCenterUrl" value="/restapi/usercenter-api/v1/">
+        <input type="hidden" value="https://kns.cnki.net/openapi/usercenter-api/v1/" id="userCenterUrlV2">
+        <input type="hidden" id="comparePageUrl" value="https://kns.cnki.net/reader/compareListRead?f1={0}&amp;f2={1}">
+        <input type="hidden" id="checkedLi" >
+    </div>
+</div>
+<script>
+    var checkCompareFn = [];
+</script>
+
+<div id="ModuleFooter">
+  <footer><!DOCTYPE html>
+<html lang="en">
+<script type="text/javascript"
+        src="https://piccache.cnki.net/kdn/20260108/footer/footer.js"></script>
+
+<script type="text/javascript">
+    $(function () {
+        backTop();
+
+    })
+    /*功能：返回顶部
+       * 说明：页面较长，滚动到大于1000px时，会显示“返回顶部”按钮
+       * */
+    function backTop() {
+        backBtn = $(".back-top");
+        var y = 100;
+        $(window).on("load scroll", function () {//滚动页面时
+            if ($(window).scrollTop() > y) backBtn.show();
+            else backBtn.hide();
+        });
+        backBtn.click(function () {//当点击跳转链接后，回到页面顶部位置
+            $('body,html').animate({scrollTop: 0}, 500);
+            return false;
+        });
+    }
+
+</script>
+
+<!--<script type="text/javascript" th:src="${@outUrlPlatformLanguageProperties.getProbeBaseUrl()+'/quote/'+@dataAdaptService.getUniplatform()+'kns8s'}"></script>-->
+
+
+
+
+    <script type="text/javascript" src="https://piccache.cnki.net/2022/nxgp/kns8/20260316v2/scripts/min/collect.min.js"></script>
+
+
+
+</footer>
+  <!--    <th:block th:if="${T(net.cnki.nxgp.kns.fliter.KnsWebConfig).getUniplatform()=='XKKB'}">-->
+  <!--        <footer th:insert="~{twocolumnsearch/share/_footerXKKB}"></footer>-->
+  <!--    </th:block>-->
+  <!--    <th:block th:if="${T(net.cnki.nxgp.kns.fliter.KnsWebConfig).getUniplatform()!='XKKB'}">-->
+  <!--        <footer th:insert="~{twocolumnsearch/share/_footer}"></footer>-->
+  <!--    </th:block>-->
+</div>
+
+<!DOCTYPE html>
+<html>
+<div class="setmodule" id="searchsetdiv">
+    <!-- 检索设置 start -->
+    <dl class="setup">
+        <dt>检索范围</dt>
+        <dd class="setdoctype">
+            <input type="hidden" id="defaultProducts" value="[&quot;YSTT4HG0&quot;,&quot;LSTPFY1C&quot;,&quot;JUP3MUPD&quot;,&quot;MPMFIG1A&quot;,&quot;EMRPGLPA&quot;,&quot;WQ0UVIAA&quot;,&quot;BLZOG7CK&quot;,&quot;PWFIRAGL&quot;,&quot;NN3FJMUV&quot;,&quot;NLBO1Z6R&quot;]">
+            <ul class="haschecked-list" data-listidx="0">
+                
+                    <li data-id="YSTT4HG0">
+                        <div class="item">学术期刊</div>
+                        <i class="icon-del"></i></li>
+                
+                    <li data-id="LSTPFY1C">
+                        <div class="item">学位论文</div>
+                        <i class="icon-del"></i></li>
+                
+                    <li data-id="JUP3MUPD">
+                        <div class="item">会议</div>
+                        <i class="icon-del"></i></li>
+                
+                    <li data-id="MPMFIG1A">
+                        <div class="item">报纸</div>
+                        <i class="icon-del"></i></li>
+                
+                    
+                
+                    <li data-id="EMRPGLPA">
+                        <div class="item">图书</div>
+                        <i class="icon-del"></i></li>
+                
+                    
+                
+                    <li data-id="WQ0UVIAA">
+                        <div class="item">标准</div>
+                        <i class="icon-del"></i></li>
+                
+                    
+                
+                    <li data-id="BLZOG7CK">
+                        <div class="item">成果</div>
+                        <i class="icon-del"></i></li>
+                
+                    <li data-id="PWFIRAGL">
+                        <div class="item">学术辑刊</div>
+                        <i class="icon-del"></i></li>
+                
+                    
+                
+                    
+                
+                    
+                
+                    
+                
+                    <li data-id="NN3FJMUV">
+                        <div class="item">特色期刊</div>
+                        <i class="icon-del"></i></li>
+                
+                    <li data-id="NLBO1Z6R">
+                        <div class="item">视频</div>
+                        <i class="icon-del"></i></li>
+                
+                    
+                
+            </ul>
+            <a class="add-doctype" href="javascript:void(0)"><i>+</i></a>
+            <ul class="doctype-list" style="display: none;">
+                
+                    <li id="YSTT4HG0" class="selected" classid="YSTT4HG0" resource="JOURNAL" searchable="true">
+                        <span>学术期刊</span>
+                        <a href="javascript:void(0)">已选</a>
+                        
+                    </li>
+                
+                    <li id="LSTPFY1C" class="selected" classid="LSTPFY1C" resource="DISSERTATION" searchable="true">
+                        <span>学位论文</span>
+                        <a href="javascript:void(0)">已选</a>
+                        
+                    </li>
+                
+                    <li id="JUP3MUPD" class="selected" classid="JUP3MUPD" resource="CONFERENCE" searchable="true">
+                        <span>会议</span>
+                        <a href="javascript:void(0)">已选</a>
+                        
+                    </li>
+                
+                    <li id="MPMFIG1A" class="selected" classid="MPMFIG1A" resource="NEWSPAPER" searchable="true">
+                        <span>报纸</span>
+                        <a href="javascript:void(0)">已选</a>
+                        
+                    </li>
+                
+                    <li id="HHCPM1F8" classid="HHCPM1F8" resource="ALMANAC" searchable="true">
+                        <span>年鉴</span>
+                        
+                        <a href="javascript:void(0)">添加</a>
+                    </li>
+                
+                    <li id="EMRPGLPA" class="selected" classid="EMRPGLPA" resource="BOOK" searchable="true">
+                        <span>图书</span>
+                        <a href="javascript:void(0)">已选</a>
+                        
+                    </li>
+                
+                    <li id="VUDIXAIY" classid="VUDIXAIY" resource="PATENT" searchable="true">
+                        <span>专利</span>
+                        
+                        <a href="javascript:void(0)">添加</a>
+                    </li>
+                
+                    <li id="WQ0UVIAA" class="selected" classid="WQ0UVIAA" resource="STANDARD" searchable="true">
+                        <span>标准</span>
+                        <a href="javascript:void(0)">已选</a>
+                        
+                    </li>
+                
+                    <li id="8JBZLDJQ" classid="8JBZLDJQ" resource="LAW_STATUTE" searchable="true">
+                        <span>法律法规</span>
+                        
+                        <a href="javascript:void(0)">添加</a>
+                    </li>
+                
+                    <li id="BLZOG7CK" class="selected" classid="BLZOG7CK" resource="ACHIEVEMENTS" searchable="true">
+                        <span>成果</span>
+                        <a href="javascript:void(0)">已选</a>
+                        
+                    </li>
+                
+                    <li id="PWFIRAGL" class="selected" classid="PWFIRAGL" resource="JOURNAL" searchable="true">
+                        <span>学术辑刊</span>
+                        <a href="javascript:void(0)">已选</a>
+                        
+                    </li>
+                
+                    
+                
+                    
+                
+                    
+                
+                    
+                
+                    <li id="NN3FJMUV" class="selected" classid="NN3FJMUV" resource="JOURNAL" searchable="true">
+                        <span>特色期刊</span>
+                        <a href="javascript:void(0)">已选</a>
+                        
+                    </li>
+                
+                    <li id="NLBO1Z6R" class="selected" classid="NLBO1Z6R" resource="VIDEO" searchable="true">
+                        <span>视频</span>
+                        <a href="javascript:void(0)">已选</a>
+                        
+                    </li>
+                
+                    <li id="T2VC03OH" classid="T2VC03OH" resource="DOCUMENT" searchable="true">
+                        <span>文库</span>
+                        
+                        <a href="javascript:void(0)">添加</a>
+                    </li>
+                
+            </ul>
+            <div class="clear"></div>
+        </dd>
+
+        <dt>检索结果</dt>
+        <dd class="dsorder">
+            <b class="tit">排序方式：</b>
+            <label isdefault="0">
+                
+                <input type="radio" name="order" value="FFD"
+                       id="FFD">相关度</input>
+            </label><label class="on" isdefault="1">
+                <input checked="" type="radio" name="order" value="PT"
+                       id="PT">发表时间</input>
+                
+            </label><label isdefault="0">
+                
+                <input type="radio" name="order" value="CF"
+                       id="CF">被引</input>
+            </label><label isdefault="0">
+                
+                <input type="radio" name="order" value="DFR"
+                       id="DFR">下载</input>
+            </label><label isdefault="0">
+                
+                <input type="radio" name="order" value="ZH"
+                       id="ZH">综合</input>
+            </label>
+        </dd>
+        <dd class="dmaxgroup">
+            <b class="tit">分组最大显示条数：</b>
+            <label class="on"><input type="radio" checked="" name="group" value="20">20</label>
+            <label><input type="radio" name="group" value="50">50</label>
+            <label><input type="radio" name="group" value="100">100</label>
+        </dd>
+        <dd class="dSearchFold">
+            <b class="tit">检索区自动折叠：</b>
+            <label class="on" >
+                <input type="radio" checked="" name="fold" value="true">
+                是
+            </label>
+            <label>
+                <input type="radio" name="fold" value="false">
+                否
+            </label>
+        </dd>
+        <dd class="drlang">
+            <b class="tit">默认检索资源语种：</b>
+            <label><input type="radio"  name="lang" value="BOTH">全部</input></label>
+            <label class="on" isdefault="1"><input type="radio" checked="" name="lang"  value="CHINESE">中文</input></label>
+            <label><input type="radio" name="lang"  value="FOREIGN">外文</input></label>
+        </dd>
+    </dl>
+
+    <script type="text/javascript">
+
+    </script>
+
+    <div class="btn-box">
+        <a href="javascript:void(0);" id="ctrl-s">保存设置</a>
+        <a href="javascript:void(0);" id="ctrl-z">恢复设置</a>
+    </div>
+    <!-- 检索设置 end-->
+
+
+</div><!-- setmodule -->
+</html>
+
+
+<input type="hidden" value="https://kns.cnki.net/dm8" id="hidDocumentManageUrl">
+<input type="hidden" value="https://kns.cnki.net/dm8/API/GetExport" id="hidQuoteUrl">
+<input type="hidden" value="/restapi/usercenter-api/v1/" id="krs">
+<input type="hidden" value="https://kns.cnki.net/openapi/usercenter-api/v1/" id="userCenterUrlV2">
+<input type="hidden" value="NZKPT" id="uniplatform">
+<input type="hidden" value="https://aipat.cnki.net/internet/intrpt/appraisal-intro"
+       id="hidPatentAppraisalUrl">
+<input type="hidden" value="https://aipat.cnki.net/internet/intrpt/panorama-intro"
+       id="hidPatentPanoramalUrl">
+<input type="hidden" value="https://aipat.cnki.net/internet/intrpt/competition-intro"
+       id="hidPatentCompetitionUrl">
+<input type="hidden" value="https://aipat.cnki.net/internet/intrpt/region-intro"
+       id="hidPatentRegionUrl">
+<input type="hidden" value="https://aipat.cnki.net/internet/intrpt/company-intro"
+       id="hidPatentCompanyUrl">
+<input type="hidden" value="https://biaozhi.cnki.net/"
+       id="hidStandardQualityUrl">
+<input id="userapiHead" type="hidden" value="http://sso.cnki.net/UserApi/">
+<input type="hidden" value="CHS" id="language">
+
+
+<input type="hidden" id="RecommAPI" name="RecommAPI" value="https://recom.cnki.net/api/">
+
+
+
+
+  <script type="text/javascript"
+          src="https://piccache.cnki.net/2022/nxgp/kns8/20260316v2/scripts/min/layout.index.min.js"></script>
+
+<script>
+  (function ($) {
+    $.clientIdInit = function () {
+      var LocalStorageKey = "fingerprintId";
+      var clientID = $.cookie("Ecp_ClientId");
+      if (clientID === undefined || clientID === "" || clientID == null || clientID === 'null') {
+        getFingerprint();
+      } else {
+        //如果当天已发送过浏览器指纹id，则退出
+        if (getLocalStorageWithExpire(LocalStorageKey)) {
+          return;
+        }
+        getFingerprint();
+      }
+
+      function getFingerprint() {
+        //等待 FingerprintJS 初始化  指纹1
+        var dynamicPath = "https:\/\/piccache.cnki.net\/2022\/nxgp\/kns8\/20260316v2\/scripts\/common\/pf.js";
+        var fpPromise = import(dynamicPath).then((FingerprintJS) =>
+            FingerprintJS.load()
+        );
+        // 获取指纹1
+        fpPromise
+            .then(fp => fp.get())
+            .then(result => {
+              // getClientId(result.visitorId);
+              saveFingerLog(result.visitorId)
+            });
+
+        function getClientId(fingerprintId) {
+          var getUrl = recSysAPI.getRecSysAPIURL() + "/api/UtilityOpenApi/GenerateClientID?fingerprint=" + fingerprintId + "&platform=" + $.getUniplatform();
+          $.ajax({
+            type: "GET",
+            url: getUrl,
+            success: function (result) {
+              if (result.Success) {
+                $.cookie('Ecp_ClientId', result.Data, {expires: 400, path: '/', domain: '.cnki.net'})
+              } else {
+                console.log(result.Message)
+              }
+            },
+            error: function (xmlHttpRequest, textStatus, errorThrown) {
+
+            }
+          });
+
+        }
+
+        //发送日志
+        function saveFingerLog(fingerprintId) {
+          if (getLocalStorageWithExpire(LocalStorageKey)) {
+            return;
+          }
+          var param = {
+            "broRes": window.screen.width + "*" + window.screen.height
+          }
+          var paramHead = {
+            "visitorId": fingerprintId
+          }
+          var url = $("#applogid").val() + "/browser";
+          if ($("#applogid").val()) {
+            $.ajax({
+              url: url,
+              type: "POST",
+              contentType: "application/json",
+              headers: paramHead,
+              data: JSON.stringify(param),
+              success: function (result) {
+                setLocalStorageCurrentDay(LocalStorageKey, fingerprintId);
+                console.log(result);
+              },
+              error: function (e) {
+                console.log(e);
+              }
+            });
+          }
+
+        }
+      }
+
+      //存储localstorage到当天24点
+      function setLocalStorageCurrentDay(key, value) {
+        // 获取当前日期
+        var now = new Date();
+        // 创建一个新的日期对象，设置为今天的日期，时间部分设置为23:59:59
+        var endOfDay = new Date(now.getFullYear(), now.getMonth(), now.getDate(), 23, 59, 59);
+        // 计算今天结束与当前时间的毫秒差
+        var millisecondsUntilEndOfDay = endOfDay.getTime() - now.getTime();
+        setLocalStorageWithExpire(key, value, millisecondsUntilEndOfDay);
+      }
+
+      function setLocalStorageWithExpire(key, value, ttl) {
+        var now = new Date().getTime();
+
+        // 创建一个对象来保存值和过期时间
+        var item = {
+          value: value,
+          expiry: now + ttl,
+        };
+        localStorage.setItem(key, JSON.stringify(item));
+      }
+
+      function getLocalStorageWithExpire(key) {
+        var itemStr = localStorage.getItem(key);
+
+        // 如果没有该项或者已经过期，返回null
+        if (!itemStr) {
+          return null;
+        }
+        var item = JSON.parse(itemStr);
+        var now = new Date().getTime();
+
+        // 检查是否过期
+        if (now > item.expiry) {
+          localStorage.removeItem(key);
+          return null;
+        }
+        return item.value;
+      }
+
+      return clientID;
+    }
+  })(jQuery)
+
+
+  //初始化clientid及指纹
+  $.clientIdInit();
+</script>
+</body>
+</html>

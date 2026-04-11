@@ -9,6 +9,40 @@ const Paper = require('../models/Paper');
 class SpiderService {
   constructor() {
     this.activeProcesses = new Map();
+    this.clientUrl = null;
+    this.clientCookies = [];
+  }
+
+  // 设置本地客户端URL
+  setClientUrl(url) {
+    this.clientUrl = url;
+    console.log(`[SpiderService] 本地客户端已连接: ${url}`);
+  }
+
+  // 获取本地客户端URL
+  getClientUrl() {
+    return this.clientUrl;
+  }
+
+  // 获取客户端状态
+  getClientStatus() {
+    return {
+      connected: !!this.clientUrl,
+      url: this.clientUrl,
+      hasCookies: this.clientCookies.length > 0,
+      cookieCount: this.clientCookies.length
+    };
+  }
+
+  // 设置客户端Cookie
+  setClientCookies(cookies) {
+    this.clientCookies = cookies;
+    console.log(`[SpiderService] 收到客户端Cookie: ${cookies.length}个`);
+  }
+
+  // 获取客户端Cookie
+  getClientCookies() {
+    return this.clientCookies;
   }
 
   async startSchoolCrawl(taskId, schoolId, maxPages = 10) {
@@ -24,11 +58,11 @@ class SpiderService {
 
       await SpiderTask.updateStatus(taskId, 'running');
 
-      // 构建爬虫命令 - 使用从项目根目录的相对路径
-      const projectRoot = path.join(__dirname, '../../../..'); // 回到项目根目录
-      const spiderPath = path.join(projectRoot, 'spider/crawl_by_school.py');
-      const downloadsDir = path.join(projectRoot, 'spider/downloads');
-      const schoolsCsvPath = path.join(projectRoot, 'spider/schools.csv');
+      // 构建爬虫命令 - 使用绝对路径
+      const projectRoot = path.resolve(__dirname, '../../..'); // 回到项目根目录 (backend/src/services → backend → 项目根目录)
+      const spiderPath = path.join(projectRoot, 'spider', 'crawl_by_school.py');
+      const downloadsDir = path.join(projectRoot, 'spider', 'downloads');
+      const schoolsCsvPath = path.join(projectRoot, 'spider', 'schools.csv');
 
       const args = [
         '--schools-csv', schoolsCsvPath,
@@ -59,6 +93,7 @@ class SpiderService {
       args.push('--max-pages', maxPages.toString());
 
       const pythonEnv = process.env.PYTHONPATH || 'python';
+      
       const processObj = spawn(pythonEnv, [spiderPath, ...args], {
         cwd: path.dirname(spiderPath),
         stdio: ['pipe', 'pipe', 'pipe'],
@@ -133,9 +168,9 @@ class SpiderService {
       
       await SpiderTask.addLog(taskId, 'info', '开始导入抓取的数据到数据库...');
 
-      // 项目根目录的相对路径
-      const projectRoot = path.join(__dirname, '../../../..'); // 回到项目根目录
-      const spiderDownloadsPath = path.join(projectRoot, 'spider/downloads/schools');
+      // 项目根目录的绝对路径
+      const projectRoot = path.resolve(__dirname, '../../..'); // 回到项目根目录
+      const spiderDownloadsPath = path.join(projectRoot, 'spider', 'downloads', 'schools');
       const schoolDirPath = path.join(spiderDownloadsPath, this.sanitizeFilename(schoolName));
       const csvFilePath = path.join(schoolDirPath, 'results_all.csv');
 

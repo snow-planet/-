@@ -4,6 +4,7 @@
 [![Node.js](https://img.shields.io/badge/Node.js-18.x-green.svg)]()
 [![Python](https://.shields.io/badge/Python-3.7+-blue.svg)]()
 [![Vue.js](https://img.shields.io/badge/Vue.js-3.x-green.svg)]()
+[![Docker](https://img.shields.io/badge/Docker-Supported-blue.svg)]()
 
 一个完整的公安科技项目监测平台，支持知网论文自动化爬取、学术数据对比分析和可视化展示。
 
@@ -15,6 +16,7 @@
 - **⚡ 实时监控**：爬虫任务进度实时跟踪，日志查看
 - **📈 多维度统计**：被引分析、下载统计、论文分布
 - **🧩 模块化设计**：前后端分离，易于扩展和维护
+- **☁️ Docker部署**：支持一键Docker部署到云服务器
 
 ## 📁 项目结构
 
@@ -26,24 +28,33 @@
 │
 ├── backend/                      # Node.js后端服务
 │   ├── src/                      # 后端源码目录
-│   ├── config/                   # 配置文件
+│   │   ├── services/            # 业务服务(SpiderService等)
+│   │   ├── controllers/         # API控制器
+│   │   ├── models/              # 数据模型
+│   │   └── server.js           # 服务入口
+│   ├── config/                  # 配置文件
+│   │   └── database.js          # 数据库连接配置
 │   ├── scripts/                  # 系统脚本
 │   ├── db_init.sql               # 数据库初始化SQL
-│   ├── package.json              # Node.js依赖配置
-│   └── README.md                 # 后端使用说明
+│   ├── Dockerfile               # Docker镜像构建文件
+│   └── package.json              # Node.js依赖配置
 │
 ├── spider/                       # Python爬虫
 │   ├── crawl_by_school.py       # 主要爬虫脚本
 │   ├── schools.csv               # 院校配置文件
-│   ├── wos_spider.py            # WOS爬虫（扩展）
 │   ├── edge_profile/            # 浏览器用户数据目录
 │   └── downloads/               # 爬取数据存储目录
 │
-└── vue3-project/                 # Vue.js前端项目
-    ├── src/                      # 前端源码目录
-    ├── package.json              # 前端依赖配置
-    └── README.md                 # 前端使用说明
-```
+├── vue3-project/                 # Vue.js前端项目
+│   ├── src/                      # 前端源码目录
+│   │   └── views/spider/         # 爬虫控制页面
+│   ├── Dockerfile               # Docker镜像构建文件
+│   └── package.json              # 前端依赖配置
+│
+├── nginx/                        # Nginx反向代理配置
+│   └── nginx.conf               # Nginx配置
+│
+└── docker-compose.yml            # Docker编排配置
 
 ## 🚀 快速开始
 
@@ -200,6 +211,58 @@ module.exports = mysql.createPool({
 2. 查看数据库是否有数据
 3. 检查网络连接和跨域设置
 
+## ☁️ Docker部署到云服务器
+
+### 前置要求
+1. 云服务器已安装Docker和Docker Compose
+2. 服务器开放端口：80, 3000
+
+### 部署步骤
+
+#### 1. 上传项目到服务器
+```bash
+# 上传项目文件夹到服务器 /opt/cnki-spider/
+scp -r ./项目文件夹 root@你的服务器IP:/opt/cnki-spider/
+```
+
+#### 2. 配置数据库连接
+修改 `backend/config/database.js`，将数据库地址改为云服务器MySQL地址：
+```javascript
+const pool = mysql.createPool({
+  host: '10.0.0.100',  // 你的云服务器内网IP
+  port: 3306,
+  user: 'root',
+  password: 'your_password',
+  database: 'cnki_spider_db',
+  // ...
+});
+```
+
+#### 3. 启动服务
+```bash
+cd /opt/cnki-spider
+docker-compose up -d
+```
+
+#### 4. 访问系统
+- 前端：http://你的服务器IP
+- 后端API：http://你的服务器IP/api
+
+### 常用命令
+```bash
+# 查看容器状态
+docker-compose ps
+
+# 查看日志
+docker-compose logs -f
+
+# 重启服务
+docker-compose restart
+
+# 停止服务
+docker-compose down
+```
+
 ## 📞 技术支持
 
 ### 检查系统状态
@@ -251,18 +314,6 @@ python -c "import selenium; print('Selenium OK')"
 
 ---
 
-## 📬 反馈与支持
-
-如果在使用过程中遇到问题：
-
-1. 仔细阅读相关文档
-2. 查看常见问题解决方案
-3. 提交详细的bug报告
-
-**祝您使用愉快！🎉**
-
----
-
-*项目最后更新：2026年4月7日*  
-*版本：v1.0.0*  
-*系统状态：✅ 完全可用*
+*项目最后更新：2026年4月11日*  
+*版本：v1.1.0*  
+*系统状态：✅ 完全可用（支持Docker部署）*

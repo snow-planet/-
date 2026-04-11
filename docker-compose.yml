@@ -1,0 +1,78 @@
+version: '3.8'
+
+services:
+  # MySQL数据库（可选，使用外部数据库可注释此部分）
+  mysql:
+    image: mysql:8.0
+    container_name: cnki-mysql
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:-cnki123456}
+      MYSQL_DATABASE: ${MYSQL_DATABASE:-cnki_spider_db}
+      MYSQL_USER: ${MYSQL_USER:-cnki}
+      MYSQL_PASSWORD: ${MYSQL_PASSWORD:-cnki123456}
+    ports:
+      - "3306:3306"
+    volumes:
+      - mysql_data:/var/lib/mysql
+      - ./backend/db_init.sql:/docker-entrypoint-initdb.d/init.sql
+    networks:
+      - cnki-network
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  # 后端服务
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    container_name: cnki-backend
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production
+      - DB_HOST=mysql
+      - DB_PORT=3306
+      - DB_USER=cnki
+      - DB_PASSWORD=cnki123456
+      - DB_NAME=cnki_spider_db
+      # 如果使用外部MySQL，注释上面几行，使用下面配置
+      # - DB_HOST=your-external-mysql-ip
+      # - DB_PORT=3306
+      # - DB_USER=root
+      # - DB_PASSWORD=your-password
+    volumes:
+      - spider_data:/app/spider/downloads
+      - uploads_data:/app/uploads
+    depends_on:
+      mysql:
+        condition: service_healthy
+    networks:
+      - cnki-network
+
+  # 前端Nginx服务
+  frontend:
+    build:
+      context: .
+      dockerfile: vue3-project/Dockerfile
+    container_name: cnki-frontend
+    restart: unless-stopped
+    ports:
+      - "80:80"
+    depends_on:
+      - backend
+    networks:
+      - cnki-network
+
+volumes:
+  mysql_data:
+  spider_data:
+  uploads_data:
+
+networks:
+  cnki-network:
+    driver: bridge

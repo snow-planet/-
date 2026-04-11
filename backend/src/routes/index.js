@@ -51,6 +51,11 @@ router.delete('/spider/tasks/:id', SpiderController.deleteTask);
 // 系统相关路由
 router.get('/spider/test-python', SpiderController.testPython);
 
+// 本地客户端相关路由
+router.get('/spider/client/status', SpiderController.checkClientStatus);
+router.post('/spider/cookie', SpiderController.receiveCookie);
+router.post('/spider/trigger-login', SpiderController.triggerLogin);
+
 // 数据导入路由
 router.post('/import/schools', upload.single('file'), SpiderController.importSchools);
 router.post('/import/papers', upload.single('file'), SpiderController.manualImportPapers);

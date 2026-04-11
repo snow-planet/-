@@ -26,9 +26,11 @@ const startForm = ref({
 
 const schools = ref<any[]>([])
 const pythonStatus = ref<{ success: boolean; version: string; error?: string } | null>(null)
+const clientStatus = ref<{ connected: boolean; hasCookies: boolean }>({ connected: false, hasCookies: false })
 
 onMounted(async () => {
   await loadPythonStatus()
+  await loadClientStatus()
   await loadSchools()
   await loadTasks()
   await loadStats()
@@ -46,6 +48,28 @@ async function loadPythonStatus() {
     }
   } catch (e) {
     pythonStatus.value = { success: false, version: '', error: '连接失败' }
+  }
+}
+
+async function loadClientStatus() {
+  try {
+    const res = await spiderApi.getClientStatus()
+    if (res.data?.success) {
+      clientStatus.value = res.data.data
+    }
+  } catch (e) {
+    clientStatus.value = { connected: false, hasCookies: false }
+  }
+}
+
+async function handleTriggerLogin() {
+  try {
+    const res = await spiderApi.triggerLogin()
+    if (res.data?.success) {
+      alert('已触发本地客户端，请查看本地浏览器完成登录')
+    }
+  } catch (e) {
+    alert('触发失败，请确保本地客户端已启动')
   }
 }
 
@@ -242,6 +266,15 @@ function formatDuration(start: string, end: string) {
         <span class="env-label">Python环境:</span>
         <span v-if="pythonStatus?.success" class="env-value">{{ pythonStatus.version }}</span>
         <span v-else class="env-value">{{ pythonStatus?.error || '未连接' }}</span>
+      </div>
+
+      <div class="env-status" :class="clientStatus?.connected ? 'env-ok' : 'env-error'">
+        <span class="env-label">本地客户端:</span>
+        <span v-if="clientStatus?.connected" class="env-value">
+          {{ clientStatus?.hasCookies ? '已登录 ✅' : '已连接(未登录)' }}
+        </span>
+        <span v-else class="env-value">未连接</span>
+        <button v-if="clientStatus?.connected && !clientStatus?.hasCookies" class="btn-text" @click="handleTriggerLogin">登录</button>
       </div>
 
       <div class="action-bar">
